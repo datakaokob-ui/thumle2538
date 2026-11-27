@@ -1,0 +1,2383 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ประวัติความเป็นมาของถ้ำเลเขากอบ | WANG THUNA SEA CAVE</title>
+  
+  <!-- Google Fonts: Prompt (หัวข้อ) และ Sarabun (เนื้อหาและบทกลอน) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDeep: '#122C26',
+            emeraldMid: '#1C4239',
+            seaTeal: '#287A73',
+            limestone: '#FAF7F0',
+            limestoneDark: '#EFE9DB',
+            ancientGold: '#C6923A',
+            ancientGoldLight: '#E5B96B',
+          },
+          fontFamily: {
+            heading: ['Prompt', 'sans-serif'],
+            body: ['Sarabun', 'sans-serif'],
+          },
+          boxShadow: {
+            heritage: '0 10px 30px -5px rgba(18, 44, 38, 0.12)',
+            goldGlow: '0 4px 20px -2px rgba(198, 146, 58, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ตั้งค่าพื้นฐานฟอนต์และการเลื่อนหน้าจอ */
+    body {
+      font-family: 'Sarabun', sans-serif;
+      background-color: #FAF7F0;
+      color: #122C26;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6, .font-heading {
+      font-family: 'Prompt', sans-serif;
+    }
+
+    /* ลวดลายพื้นหลังหินปูนและคลื่นน้ำแบบละเอียด */
+    .bg-limestone-texture {
+      background-color: #FAF7F0;
+      background-image: radial-gradient(rgba(198, 146, 58, 0.08) 1px, transparent 1px),
+                        radial-gradient(rgba(40, 122, 115, 0.06) 1px, #FAF7F0 1px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+
+    .bg-emerald-cave {
+      background: linear-gradient(145deg, #0D211C 0%, #122C26 45%, #1C4239 100%);
+    }
+
+    /* แอนิเมชันระลอกน้ำและแสงเรืองรอง */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.75; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    .map-pin-pulse {
+      animation: pulseGlow 2.4s infinite ease-in-out;
+      transform-origin: center;
+      transform-box: fill-box;
+    }
+
+    /* สไตล์ฟิล์มภาพถ่ายขาวดำย้อนยุค พ.ศ. 2538 */
+    .vintage-film-frame {
+      background: #1a1a18;
+      border: 6px solid #2b2925;
+      box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.85), 0 8px 20px rgba(0, 0, 0, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* กรอบและฟิลเตอร์ภาพถ่ายประวัติศาสตร์ผู้เรียบเรียง (กลมกลืนกับธีมเขียวมรกต-กระดาษสา) */
+    .archival-heritage-card {
+      background: linear-gradient(145deg, #FBF8F1 0%, #EFE8D8 100%);
+      border: 2px solid rgba(198, 146, 58, 0.75);
+      box-shadow: 0 12px 28px -6px rgba(9, 23, 19, 0.55), inset 0 0 18px rgba(176, 141, 87, 0.22);
+    }
+
+    .archival-photo-filter {
+      filter: sepia(22%) contrast(106%) brightness(98%);
+    }
+
+    .film-date-stamp {
+      font-family: 'Courier New', monospace;
+      color: #ff9d3b;
+      text-shadow: 0 0 4px rgba(255, 115, 0, 0.8);
+      letter-spacing: 1px;
+      font-weight: bold;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #EFE9DB;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #287A73;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #122C26;
+    }
+
+    /* Tab Active Transition */
+    .nav-link.active {
+      color: #E5B96B;
+      border-bottom: 2px solid #C6923A;
+    }
+  </style>
+</head>
+<body class="bg-limestone-texture text-emeraldDeep antialiased selection:bg-ancientGold selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY NAVIGATION BAR (เมนูนำทางแบบ Responsive)                       -->
+  <!-- ===================================================================== -->
+  <nav id="navbar" class="sticky top-0 z-50 bg-emeraldDeep/95 backdrop-blur-md border-b border-ancientGold/30 text-limestone shadow-lg transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand / Logo -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-gradient-to-br from-ancientGold to-yellow-700 flex items-center justify-center shadow-goldGlow group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6 text-emeraldDeep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 20h18L15 7l-3 5-3-3-6 11z" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 20c3-2 6 2 10 0s7 2 10 0" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-heading font-bold text-base md:text-lg tracking-wide text-limestone block leading-tight">ถ้ำเลเขากอบ</span>
+            <span class="text-[11px] md:text-xs text-ancientGoldLight tracking-wider uppercase block">Wang Thuna Sea Cave • จ.ตรัง</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden lg:flex items-center space-x-1 xl:space-x-2 text-sm font-heading">
+          <a href="#intro" class="nav-link px-3 py-2 rounded-lg hover:text-ancientGoldLight transition-colors">บทนำและคำเชิญชวน</a>
+          <a href="#geography" class="nav-link px-3 py-2 rounded-lg hover:text-ancientGoldLight transition-colors">ภูมิศาสตร์และสภาพถ้ำ</a>
+          <a href="#maps" class="nav-link px-3 py-2 rounded-lg hover:text-ancientGoldLight transition-colors">แผนที่และภาพลายเส้น</a>
+          <a href="#ecology" class="nav-link px-3 py-2 rounded-lg hover:text-ancientGoldLight transition-colors">ระบบนิเวศและข้อปฏิบัติ</a>
+          <a href="#gallery" class="nav-link px-3 py-2 rounded-lg hover:text-ancientGoldLight transition-colors">ภาพถ่ายประวัติศาสตร์ ๒๕๓๘</a>
+          <a href="#legend" class="nav-link px-3 py-2 rounded-lg hover:text-ancientGoldLight transition-colors">ตำนานคำกลอน ๘ ตอน</a>
+        </div>
+
+        <!-- CTA Button & Mobile Hamburger -->
+        <div class="flex items-center gap-2">
+          <a href="#maps" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-ancientGold hover:bg-ancientGoldLight text-emeraldDeep font-heading font-semibold text-xs md:text-sm shadow-goldGlow transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+            สำรวจแผนที่ถ้ำ
+          </a>
+          <button id="mobile-menu-btn" aria-label="เปิดเมนูนำทาง" class="lg:hidden p-2.5 rounded-xl bg-emeraldMid/80 text-limestone hover:text-ancientGoldLight focus:outline-none border border-ancientGold/30">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-emeraldDeep border-t border-ancientGold/20 px-4 pt-2 pb-5 space-y-1.5 shadow-2xl">
+      <a href="#intro" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-heading hover:bg-emeraldMid hover:text-ancientGoldLight">๑. บทนำและคำเชิญชวน</a>
+      <a href="#geography" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-heading hover:bg-emeraldMid hover:text-ancientGoldLight">๒. ข้อมูลทางภูมิศาสตร์และสภาพถ้ำ</a>
+      <a href="#maps" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-heading hover:bg-emeraldMid hover:text-ancientGoldLight">๓. แผนที่และภาพวาดลายเส้น</a>
+      <a href="#ecology" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-heading hover:bg-emeraldMid hover:text-ancientGoldLight">๔. ระบบนิเวศ สัตว์ป่า พันธุ์ไม้ และข้อปฏิบัติ</a>
+      <a href="#gallery" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-heading hover:bg-emeraldMid hover:text-ancientGoldLight">๕. คลังภาพถ่ายประวัติศาสตร์ พ.ศ. ๒๕๓๘</a>
+      <a href="#legend" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-heading hover:bg-emeraldMid hover:text-ancientGoldLight">๖. ตำนานถ้ำทะเลเขากอบ (ฉบับคำกลอน ๘ ตอน)</a>
+    </div>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- HEADER / HERO BANNER (หัวข้อหลัก: ประวัติความเป็นมาของถ้ำเลเขากอบ)     -->
+  <!-- ===================================================================== -->
+  <header id="top" class="relative bg-emerald-cave text-limestone overflow-hidden pt-12 pb-20 md:pt-20 md:pb-28 border-b-4 border-ancientGold">
+    <!-- Decorative Cave & Mountain SVG Background Illustration -->
+    <div class="absolute inset-0 pointer-events-none opacity-30">
+      <svg class="w-full h-full object-cover" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="caveGlow" cx="50%" cy="35%" r="55%">
+            <stop offset="0%" stop-color="#287A73" stop-opacity="0.7"/>
+            <stop offset="60%" stop-color="#122C26" stop-opacity="0.2"/>
+            <stop offset="100%" stop-color="#091714" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="waterShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#287A73" stop-opacity="0.2"/>
+            <stop offset="50%" stop-color="#C6923A" stop-opacity="0.4"/>
+            <stop offset="100%" stop-color="#287A73" stop-opacity="0.2"/>
+          </linearGradient>
+        </defs>
+        <rect width="1440" height="700" fill="url(#caveGlow)"/>
+        <!-- Stalactites top -->
+        <path d="M0,0 L1440,0 L1440,120 Q1380,180 1340,90 Q1290,220 1240,110 Q1180,170 1120,85 Q1050,240 980,95 Q920,160 860,70 Q790,190 720,80 Q650,210 580,90 Q510,165 440,75 Q370,220 300,100 Q230,180 160,85 Q90,190 0,110 Z" fill="#0A1915"/>
+        <!-- Limestone Karst Silhouette -->
+        <path d="M120,560 L280,260 L360,310 L460,180 L580,290 L690,210 L820,340 L940,250 L1080,560 Z" fill="#16352E" opacity="0.75"/>
+        <!-- Subterranean Emerald River -->
+        <path d="M0,560 Q360,520 720,560 T1440,560 L1440,700 L0,700 Z" fill="#0E2621"/>
+        <path d="M180,585 Q520,565 860,590 T1320,580" stroke="url(#waterShimmer)" stroke-width="3" fill="none"/>
+        <path d="M260,620 Q620,600 980,625 T1380,615" stroke="url(#waterShimmer)" stroke-width="2" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-4xl mx-auto">
+        <!-- Archival Document Pill -->
+        <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-emeraldMid/90 border border-ancientGold/50 text-ancientGoldLight text-xs sm:text-sm font-heading mb-6 shadow-md">
+          <span class="w-2 h-2 rounded-full bg-ancientGold animate-ping"></span>
+          <span>เอกสารประวัติศาสตร์ฉบับเดิม • บันทึกเมื่อวันที่ ๑ กุมภาพันธ์ พ.ศ. ๒๕๓๘</span>
+        </div>
+
+        <!-- Mandatory Main Header Title -->
+        <h1 class="font-heading font-bold text-3xl sm:text-5xl md:text-6xl text-white tracking-tight leading-tight mb-4 drop-shadow-md">
+          ประวัติความเป็นมาของ<span class="text-ancientGoldLight block sm:inline mt-1 sm:mt-0">ถ้ำเลเขากอบ</span>
+        </h1>
+
+        <p class="font-heading text-lg sm:text-2xl text-teal-200 font-medium mb-6">
+          บรรยายสรุป ถ้ำทะเลเขากอบ (ถ้ำเล) • <span class="tracking-widest text-ancientGoldLight">WANG THUNA SEA CAVE</span>
+        </p>
+
+        <!-- Original Document Metadata & Author Expedition Photo Box -->
+        <div class="bg-emeraldDeep/85 backdrop-blur-md border border-ancientGold/45 rounded-3xl p-5 sm:p-7 mb-8 max-w-4xl mx-auto shadow-2xl text-limestone/95">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+            
+            <!-- Left: Archival Framed Photo of Nit Siwarangkun & Expedition Team (1995) -->
+            <div class="md:col-span-6">
+              <div class="archival-heritage-card rounded-2xl p-2.5 sm:p-3 text-emeraldDeep transform md:-rotate-1 hover:rotate-0 transition-transform duration-500">
+                <div class="relative aspect-[16/10] w-full rounded-xl overflow-hidden bg-[#1e1d1a] border border-amber-900/30 group">
+                  <img
+                    id="author-expedition-img"
+                    src="Screenshot 2026-11-27 132816.jpg"
+                    alt="นายนิตย์ สีห์วรางกูร นายอำเภอห้วยยอด และคณะสำรวจภายในถ้ำเลเขากอบ พ.ศ. ๒๕๓๘"
+                    class="w-full h-full object-cover archival-photo-filter transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <canvas
+                    id="author-expedition-canvas"
+                    width="640"
+                    height="400"
+                    class="hidden w-full h-full object-cover archival-photo-filter"
+                  ></canvas>
+
+                  <!-- Soft Warm Vignette for Seamless Blending -->
+                  <div class="pointer-events-none absolute inset-0 shadow-[inset_0_0_26px_rgba(24,20,14,0.65)]"></div>
+
+                  <!-- Subtle Archival Year Badge -->
+                  <span class="pointer-events-none absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-md bg-emeraldDeep/85 text-ancientGoldLight border border-ancientGold/40 text-[11px] font-heading">
+                    ภาพถ่ายสำรวจ พ.ศ. ๒๕๓๘
+                  </span>
+
+                  <!-- Optional Upload / Reset Controls -->
+                  <div class="absolute bottom-2 right-2 flex items-center gap-1.5 opacity-85 hover:opacity-100 transition-opacity">
+                    <label
+                      for="author-photo-upload"
+                      title="อัปโหลดหรือเปลี่ยนภาพถ่าย"
+                      class="cursor-pointer px-2.5 py-1 rounded-lg bg-emeraldDeep/90 hover:bg-ancientGold text-limestone hover:text-emeraldDeep border border-ancientGold/50 text-[11px] font-heading font-medium shadow-md flex items-center gap-1 transition-colors"
+                    >
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                      </svg>
+                      <span>เปลี่ยนภาพ</span>
+                    </label>
+                    <button
+                      id="author-photo-reset"
+                      type="button"
+                      title="คืนค่าภาพต้นฉบับ"
+                      class="hidden px-2 py-1 rounded-lg bg-stone-800/90 hover:bg-red-700 text-white text-[11px] font-heading shadow-md transition-colors"
+                    >
+                      คืนค่า
+                    </button>
+                    <input id="author-photo-upload" type="file" accept="image/*" class="hidden" />
+                  </div>
+                </div>
+
+                <!-- Aged Paper Mat Caption -->
+                <p class="mt-2.5 text-center font-heading font-medium text-xs sm:text-[13px] text-emeraldDeep/90 leading-snug">
+                  นายนิตย์ สีห์วรางกูร นายอำเภอห้วยยอด และคณะผู้สำรวจ<br class="sm:hidden" />ภายในถ้ำทะเลเขากอบ พ.ศ. ๒๕๓๘
+                </p>
+              </div>
+            </div>
+
+            <!-- Right: Author Name, Title, Date & Location Metadata -->
+            <div class="md:col-span-6 text-center md:text-left space-y-4 md:pl-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-ancientGold/20 border border-ancientGold/40 text-ancientGoldLight text-xs font-heading">
+                <span>ผู้เรียบเรียงและประพันธ์เอกสารต้นฉบับ</span>
+              </div>
+
+              <div>
+                <h2 class="font-heading font-bold text-2xl sm:text-3xl text-white leading-snug">
+                  โดย นายนิตย์ สีห์วรางกูร
+                </h2>
+                <p class="font-heading font-semibold text-lg sm:text-xl text-ancientGoldLight mt-0.5">
+                  นายอำเภอห้วยยอด
+                </p>
+              </div>
+
+              <!-- Ornamental Gold Divider & Date -->
+              <div class="pt-3 border-t border-ancientGold/30 flex flex-col sm:flex-row md:flex-col gap-2 text-sm text-limestone/90">
+                <div class="flex items-center justify-center md:justify-start gap-2">
+                  <svg class="w-4 h-4 text-ancientGold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                  </svg>
+                  <span>วันที่บันทึกเอกสาร: <strong class="text-white">๑ กุมภาพันธ์ ๒๕๓๘</strong> <span class="text-xs text-teal-200">(สำรวจ ๘–๑๕ ม.ค. ๒๕๓๘)</span></span>
+                </div>
+                <div class="flex items-center justify-center md:justify-start gap-2">
+                  <svg class="w-4 h-4 text-ancientGold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                  <span>หมู่ที่ ๑, ๑๐ ตำบลเขากอบ อำเภอห้วยยอด จังหวัดตรัง</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#intro" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-gradient-to-r from-ancientGold to-yellow-600 hover:from-ancientGoldLight hover:to-ancientGold text-emeraldDeep font-heading font-bold text-base shadow-goldGlow transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+            <span>เริ่มต้นการเดินทางสู่เมืองบาดาล</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+          </a>
+          <a href="#legend" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-emeraldMid/90 hover:bg-seaTeal text-limestone border border-ancientGold/50 font-heading font-medium text-base transition-all flex items-center justify-center gap-2">
+            <svg class="w-5 h-5 text-ancientGoldLight" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            <span>อ่านตำนานคำกลอน ๘ ตอน</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Sales-Page Key Highlights Bar -->
+      <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="bg-emeraldMid/70 backdrop-blur-sm border border-ancientGold/30 rounded-2xl p-4 sm:p-5 text-center">
+          <div class="text-2xl sm:text-3xl font-heading font-bold text-ancientGoldLight">๔ กม.</div>
+          <div class="text-xs sm:text-sm text-limestone/90 mt-1">ความยาวลำคลองทะเลใต้ภูเขา</div>
+        </div>
+        <div class="bg-emeraldMid/70 backdrop-blur-sm border border-ancientGold/30 rounded-2xl p-4 sm:p-5 text-center">
+          <div class="text-2xl sm:text-3xl font-heading font-bold text-ancientGoldLight">๗ ช่องทาง</div>
+          <div class="text-xs sm:text-sm text-limestone/90 mt-1">ทางเข้าออกรอบภูเขาหินปูน</div>
+        </div>
+        <div class="bg-emeraldMid/70 backdrop-blur-sm border border-ancientGold/30 rounded-2xl p-4 sm:p-5 text-center">
+          <div class="text-2xl sm:text-3xl font-heading font-bold text-ancientGoldLight">๒๐๐ เมตร</div>
+          <div class="text-xs sm:text-sm text-limestone/90 mt-1">ความสูงยอดเขา (เทียบตึก ๑๐๐ ชั้น)</div>
+        </div>
+        <div class="bg-emeraldMid/70 backdrop-blur-sm border border-ancientGold/30 rounded-2xl p-4 sm:p-5 text-center">
+          <div class="text-2xl sm:text-3xl font-heading font-bold text-ancientGoldLight">๕ นาที</div>
+          <div class="text-xs sm:text-sm text-limestone/90 mt-1">เดินทางจากตลาดห้วยยอด</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 1: บทนำและคำเชิญชวน (Introduction & Invitation)               -->
+  <!-- ===================================================================== -->
+  <section id="intro" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <!-- Left: Traditional Invitation Poem Card -->
+      <div class="lg:col-span-5">
+        <div class="relative bg-emeraldDeep text-limestone rounded-3xl p-8 sm:p-10 shadow-heritage border-2 border-ancientGold/60 overflow-hidden">
+          <!-- Corner Ornate SVG -->
+          <svg class="absolute top-3 right-3 w-16 h-16 text-ancientGold/25" viewBox="0 0 64 64" fill="currentColor">
+            <path d="M32 4C16.5 4 4 16.5 4 32c0 8.5 3.8 16.1 9.8 21.2C11 46 12 36 20 28s18-9 25.2-6.2C40.1 15.8 36.5 4 32 4z"/>
+          </svg>
+
+          <span class="inline-block px-3 py-1 rounded-full bg-ancientGold/20 text-ancientGoldLight text-xs font-heading tracking-wider mb-4">
+            คำขวัญและกลอนเชิญชวนของชาวห้วยยอด
+          </span>
+
+          <blockquote class="space-y-3 text-lg sm:text-xl md:text-2xl font-medium leading-relaxed text-limestone border-l-4 border-ancientGold pl-5 py-2 my-4">
+            <p class="flex flex-wrap justify-between gap-2">
+              <span>ทะเลใต้ภูเขา</span>
+              <span class="text-ancientGoldLight">ยาวสุดในสยาม</span>
+            </p>
+            <p class="flex flex-wrap justify-between gap-2">
+              <span>น้ำรอบคีรี</span>
+              <span class="text-ancientGoldLight">ที่เขากอบ</span>
+            </p>
+            <p class="pt-2 text-teal-200">มาถึงห้วยยอดต้องลอดถ้ำเล</p>
+            <p class="text-teal-200">ถึงเมืองตรังเพเที่ยวเลสองห้อง</p>
+          </blockquote>
+
+          <div class="mt-6 pt-5 border-t border-ancientGold/25 flex items-center gap-3 text-xs sm:text-sm text-limestone/80">
+            <svg class="w-5 h-5 text-ancientGold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span>คัดลอกจากหน้าปกใน บรรยายสรุปถ้ำทะเลเขากอบ (๑ กุมภาพันธ์ ๒๕๓๘)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Invitation Narrative & All-in-One Tourism Appeal -->
+      <div class="lg:col-span-7 space-y-6">
+        <div>
+          <span class="text-seaTeal font-heading font-semibold text-sm uppercase tracking-wider">ส่วนที่ ๑ • บทนำและคำเชิญชวน</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-4xl text-emeraldDeep mt-1">
+            สถานที่ท่องเที่ยวครบวงจรของชาวห้วยยอด <span class="text-seaTeal">ประตูสู่เมืองบาดาล</span>
+          </h2>
+        </div>
+
+        <p class="text-base sm:text-lg leading-relaxed text-emeraldDeep/90">
+          กลอนสองบทข้างต้น เป็นคำเชิญชวนของชาวห้วยยอดที่เชิญชวนนักท่องเที่ยวให้เดินทางมาสัมผัส <strong>"ถ้ำเล"</strong> สถานที่ท่องเที่ยวครบวงจรของชาวห้วยยอด ท่านสามารถเดินทางจากตลาดห้วยยอดเพียง <strong>๕ นาที</strong> ก็ถึง "ถ้ำเล" ที่นั่นท่านจะได้นั่งเรือเที่ยวถ้ำ ลอดใต้ภูเขาหินปูนอันมหัศจรรย์ ซึ่งเปรียบเสมือน <strong>ประตูสู่เมืองบาดาล โลกใต้พิภพในตำนานความเชื่อของคนโบราณ</strong>
+        </p>
+
+        <p class="text-base sm:text-lg leading-relaxed text-emeraldDeep/90">
+          หากโชคดีท่านอาจได้พบ <strong>เหล็กไหล</strong> หรือได้ยล <strong>สมบัติพญานาคราช</strong> และอย่างน้อยที่สุดท่านยังได้ทดสอบสมรรถภาพร่างกายของท่านว่าแข็งแรงเพียงใดผ่านกิจกรรมผจญภัยหลากหลายรูปแบบ
+        </p>
+
+        <!-- 8 Complete Activities Badges -->
+        <div class="bg-white/90 rounded-2xl p-6 border border-ancientGold/30 shadow-sm">
+          <h3 class="font-heading font-semibold text-base sm:text-lg text-emeraldDeep mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-seaTeal"></span>
+            ๘ กิจกรรมท่องเที่ยวครบวงจร ณ ถ้ำเลเขากอบ
+          </h3>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm font-heading">
+            <div class="flex items-center gap-2 p-2.5 rounded-xl bg-limestone border border-emeraldDeep/10">
+              <span class="text-seaTeal font-bold">๐๑</span> <span>ลุยโคลน</span>
+            </div>
+            <div class="flex items-center gap-2 p-2.5 rounded-xl bg-limestone border border-emeraldDeep/10">
+              <span class="text-seaTeal font-bold">๐๒</span> <span>ลอดถ้ำ</span>
+            </div>
+            <div class="flex items-center gap-2 p-2.5 rounded-xl bg-limestone border border-emeraldDeep/10">
+              <span class="text-seaTeal font-bold">๐๓</span> <span>เล่นน้ำ</span>
+            </div>
+            <div class="flex items-center gap-2 p-2.5 rounded-xl bg-limestone border border-emeraldDeep/10">
+              <span class="text-seaTeal font-bold">๐๔</span> <span>ตกปลา</span>
+            </div>
+            <div class="flex items-center gap-2 p-2.5 rounded-xl bg-limestone border border-emeraldDeep/10">
+              <span class="text-seaTeal font-bold">๐๕</span> <span>เดินป่า</span>
+            </div>
+            <div class="flex items-center gap-2 p-2.5 rounded-xl bg-limestone border border-emeraldDeep/10">
+              <span class="text-seaTeal font-bold">๐๖</span> <span>ขึ้นเขา</span>
+            </div>
+            <div class="flex items-center gap-2 p-2.5 rounded-xl bg-limestone border border-emeraldDeep/10">
+              <span class="text-seaTeal font-bold">๐๗</span> <span>ไหว้เจ้า</span>
+            </div>
+            <div class="flex items-center gap-2 p-2.5 rounded-xl bg-limestone border border-emeraldDeep/10">
+              <span class="text-seaTeal font-bold">๐๘</span> <span>ทำบุญ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: ข้อมูลทางภูมิศาสตร์และกายภาพ (Geography & Cave Interior)     -->
+  <!-- ===================================================================== -->
+  <section id="geography" class="py-16 md:py-24 bg-limestoneDark/70 border-y border-ancientGold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-seaTeal font-heading font-semibold text-sm uppercase tracking-wider">ส่วนที่ ๒ • ข้อมูลทางภูมิศาสตร์และกายภาพ</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-4xl text-emeraldDeep mt-1">
+          ลักษณะภูมิประเทศ สภาพภายในถ้ำ อากาศ และแสงสว่าง
+        </h2>
+        <p class="text-emeraldDeep/80 mt-3 text-base sm:text-lg">
+          "สรุปแล้วถ้ำทะเลเขากอบ เปรียบเสมือนฟองน้ำขรุขระ มีรูพรุนโดยรอบ ถ้าย่อส่วนลงเหลือขนาดจอมปลวก บุคคลธรรมดาคงจะสามารถยกขึ้นแบกบนบ่าได้อย่างสบาย"
+        </p>
+      </div>
+
+      <!-- Infographic Stats Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+        <div class="bg-white rounded-2xl p-6 shadow-heritage border-t-4 border-seaTeal">
+          <div class="text-xs font-heading text-seaTeal uppercase font-semibold">พื้นที่ตัวเขากอบรวม</div>
+          <div class="text-3xl font-heading font-bold text-emeraldDeep mt-1">~๓๐๐ ไร่</div>
+          <p class="text-sm text-emeraldDeep/75 mt-2">ความยาวประมาณ ๘๐๐ เมตร กว้างประมาณ ๔๐๐ เมตร มีที่ราบเชิงเขารอบภูเขาประมาณ ๒๐ ไร่ (สร้างอาคารที่พักได้)</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-heritage border-t-4 border-ancientGold">
+          <div class="text-xs font-heading text-ancientGold uppercase font-semibold">พื้นที่ถ้ำและแหล่งน้ำใต้เขา</div>
+          <div class="text-3xl font-heading font-bold text-emeraldDeep mt-1">~๒๐๐ ไร่</div>
+          <p class="text-sm text-emeraldDeep/75 mt-2">ถ้ำคดเคี้ยววกวนยาวรวม ๔ กม. ประมาณครึ่งหนึ่ง (๑๐๐ ไร่) มีน้ำขังเกือบตลอดปี สามารถล่องเรือได้</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-heritage border-t-4 border-emeraldMid">
+          <div class="text-xs font-heading text-emeraldMid uppercase font-semibold">ยอดสูงสุดและจุดชมวิว</div>
+          <div class="text-3xl font-heading font-bold text-emeraldDeep mt-1">~๒๐๐ เมตร</div>
+          <p class="text-sm text-emeraldDeep/75 mt-2">เทียบเท่าตึก ๑๐๐ ชั้น มองเห็นเกาะลันตา จ.กระบี่, ภูเขาหลวง อ.ทุ่งสง จ.นครศรีธรรมราช และ อ.ห้วยยอด</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-heritage border-t-4 border-seaTeal">
+          <div class="text-xs font-heading text-seaTeal uppercase font-semibold">ระยะทางและการเดินทาง</div>
+          <div class="text-3xl font-heading font-bold text-emeraldDeep mt-1">๗๐๐ เมตร</div>
+          <p class="text-sm text-emeraldDeep/75 mt-2">ห่างจากถนนเพชรเกษม ๗๐๐ ม. ห่างที่ว่าการอำเภอห้วยยอดไปทางตะวันตก ๖ กม. (หรือ ๑๐ กม. ตามถนนเพชรเกษม)</p>
+        </div>
+      </div>
+
+      <!-- Detailed Cards: General Area & 7 Entrances -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+        <!-- Left 7 cols: General Terrain & Water System -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-heritage border border-ancientGold/20 space-y-5">
+          <h3 class="font-heading font-bold text-xl sm:text-2xl text-emeraldDeep flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-emeraldDeep text-ancientGoldLight flex items-center justify-center text-base">๑</span>
+            สภาพพื้นที่โดยทั่วไปของถ้ำทะเลเขากอบ
+          </h3>
+          
+          <div class="space-y-4 text-base leading-relaxed text-emeraldDeep/90">
+            <p>
+              <strong>ลักษณะภูเขาและสภาพแวดล้อม:</strong> "เขากอบ" เป็นภูเขาหินปูนโดด ๆ มีภูเขาเล็ก ๆ ที่อยู่ใกล้ที่สุดห่างประมาณ <strong>๑,๓๐๐ เมตร</strong> คือ <strong>"เขาหัวแตก" หรือ "เขาพระสุเมรุ"</strong> พื้นที่รอบภูเขาด้านทิศเหนือและตะวันตกเป็นสวนยางพารา ด้านทิศใต้และตะวันออกเป็นทุ่งนา มียอดเขาสูง ๕–๖ ยอด ยอดที่สูงที่สุดสูงประมาณ ๒๐๐ เมตร มีหน้าผาสูงชันตั้งฉากกับพื้นดิน เรียกว่า <strong>"ผานางคอย"</strong> อยู่ทางด้านทิศใต้ของภูเขา (ความยาวหน้าผาประมาณ ๓๐๐ เมตร สูง ๒๐๐ เมตร)
+            </p>
+            <p>
+              <strong>ระบบลำคลองธรรมชาติ:</strong> รอบภูเขามีลำคลองธรรมชาติไหลล้อมรอบ (สภาพเดิมตื้นเขิน ปัจจุบันขุดลอกจนสามารถล่องเรือรอบภูเขาได้) น้ำในลำคลองนี้ไหลมาจาก <strong>เทือกเขาบรรทัด</strong> (ระยะห่างประมาณ ๒๐ กิโลเมตร) ไหลมาตามคลองท่างิ้ว คลองศักดิ์สิทธิ์ คลองยางยวน เมื่อถึงเขากอบสายน้ำแยกออกเป็นหลายสาย มี ๒ สายที่ไหลอ้อมภูเขา อีกหลายสายไหลลอดทะลุใต้ภูเขา กลายเป็นทะเลใต้ภูเขา ความยาวรวมของลำคลองใต้ภูเขาประมาณ ๔ กิโลเมตร ปกติน้ำจะใสสะอาดและเย็นจัด
+            </p>
+            <p>
+              <strong>ถนนรอบภูเขาและถ้ำภายนอก:</strong> ริมฝั่งคลองรอบภูเขาด้านตรงข้ามกับภูเขา ได้รับการพัฒนาเป็นถนนรอบภูเขา สามารถขับรถชมภูเขาได้โดยรอบ ด้านทิศตะวันออกมี <strong>ถ้ำค้างคาว</strong> และ <strong>ถ้ำพระ</strong> ซึ่งทั้งสองถ้ำนี้อยู่นอกถ้ำทะเล
+            </p>
+            <p>
+              <strong>ลักษณะยอดเขาสูงสุด:</strong> บนยอดสูงสุดมีพื้นที่ราบสลับกับลานหินแตกเนื้อที่ประมาณ <strong>๕ ไร่</strong> มีลักษณะคล้าย <strong>หัวตะปูเกลียว</strong> คือเกือบกลม มีร่องตรงกลางลึกประมาณ ๒๐ เมตร ส่วนยอดอื่น ๆ มียอดแหลมเกือบเป็นรูปปิรามิด สามารถพัฒนาเป็นจุดชมวิวทิวทัศน์ได้กว้างไกล
+            </p>
+          </div>
+        </div>
+
+        <!-- Right 5 cols: 7 Entrances & Exits Breakdown Table -->
+        <div class="lg:col-span-5 bg-emeraldDeep text-limestone rounded-3xl p-6 sm:p-8 shadow-heritage border border-ancientGold/40 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="font-heading font-bold text-xl text-ancientGoldLight">ช่องทางเข้าออกถ้ำทะเล (รวม ๗ ช่องทาง)</h3>
+              <span class="px-3 py-1 rounded-full bg-seaTeal text-xs font-heading">๔ ทิศรอบภูเขา</span>
+            </div>
+            <p class="text-sm text-limestone/85 mb-5">
+              ทางเข้าออกถ้ำทะเลเขากอบมีทั้งหมด ๗ ช่องทาง แบ่งตามทิศทางและความสามารถในการสัญจรดังนี้:
+            </p>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-ancientGold/40 text-ancientGoldLight font-heading">
+                    <th class="py-2.5 px-2">ทิศทาง</th>
+                    <th class="py-2.5 px-2 text-center">จำนวน</th>
+                    <th class="py-2.5 px-2">ลักษณะการสัญจร</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-limestone/15">
+                  <tr>
+                    <td class="py-3 px-2 font-semibold">ทิศเหนือ</td>
+                    <td class="py-3 px-2 text-center font-heading text-ancientGoldLight">๑ ช่อง</td>
+                    <td class="py-3 px-2">เรือเข้าได้</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-2 font-semibold">ทิศใต้</td>
+                    <td class="py-3 px-2 text-center font-heading text-ancientGoldLight">๑ ช่อง</td>
+                    <td class="py-3 px-2">น้ำเข้าได้ แต่ล่องเรือไม่ได้ <span class="text-teal-300 block text-xs">(ช่องถ้ำกุ้งกั้ง)</span></td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-2 font-semibold">ทิศตะวันออก</td>
+                    <td class="py-3 px-2 text-center font-heading text-ancientGoldLight">๓ ช่อง</td>
+                    <td class="py-3 px-2">เรือเข้าได้ ๒ ช่อง, ช่องเดินเท้า ๑ ช่อง</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-2 font-semibold">ทิศตะวันตก</td>
+                    <td class="py-3 px-2 text-center font-heading text-ancientGoldLight">๒ ช่อง</td>
+                    <td class="py-3 px-2">เรือเข้าได้ ๑ ช่อง, ช่องเดินเท้า ๑ ช่อง</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Summary Pills -->
+          <div class="mt-6 pt-5 border-t border-ancientGold/30">
+            <div class="text-xs font-heading text-ancientGoldLight uppercase mb-3">สรุปรวมช่องทางทั้ง ๗ ช่อง:</div>
+            <div class="grid grid-cols-3 gap-2 text-center">
+              <div class="bg-emeraldMid rounded-xl p-3 border border-teal-500/30">
+                <div class="text-xl font-heading font-bold text-teal-300">๔ ช่อง</div>
+                <div class="text-xs text-limestone/90">เรือเข้าได้</div>
+              </div>
+              <div class="bg-emeraldMid rounded-xl p-3 border border-ancientGold/30">
+                <div class="text-xl font-heading font-bold text-ancientGoldLight">๒ ช่อง</div>
+                <div class="text-xs text-limestone/90">ช่องเดินเท้า</div>
+              </div>
+              <div class="bg-emeraldMid rounded-xl p-3 border border-red-400/30">
+                <div class="text-xl font-heading font-bold text-amber-300">๑ ช่อง</div>
+                <div class="text-xs text-limestone/90">น้ำเข้า (เรือเข้าไม่ได้)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-sections 2, 3, 4: Cave Interior, Climate, Lighting -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 2.1 Water Channels -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-heritage border border-seaTeal/20">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="px-3 py-1 rounded-lg bg-seaTeal/15 text-seaTeal font-heading font-bold text-sm">ข้อ ๒.๑</span>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-emeraldDeep">พื้นที่ส่วนที่มีน้ำไหลผ่าน</h3>
+          </div>
+          <ul class="space-y-2.5 text-sm sm:text-base text-emeraldDeep/90 leading-relaxed list-disc pl-5">
+            <li>มีสภาพเหมือนแม่น้ำลำคลองโดยทั่วไป ช่วงน้ำฝนน้อยจะมีน้ำขังเป็นแอ่งและมีสันดอนผุดขึ้นมาเป็นตอน ๆ ช่วงน้ำมากสามารถใช้เรือเดินทางเข้าไปในถ้ำได้ตลอด</li>
+            <li><strong>ข้อยกเว้น:</strong> ใน <strong>ถ้ำกุ้งกั้ง</strong> (ทางเข้าออกจากถ้ำทางด้านทิศใต้) สภาพภายในมีลักษณะคล้ายแก่งหินขวางทางน้ำ ไม่สามารถล่องเรือเข้าไปได้</li>
+            <li><strong>สภาพพื้นและผนังถ้ำ:</strong> พื้นถ้ำโดยทั่วไปเป็นโคลนปนทราย บางแห่งเป็นหิน บางแห่งเป็นดินเหนียว ผนังถ้ำบางส่วนเป็นหิน บางส่วนเป็นดินเหนียวพอกติดกับหิน</li>
+            <li><strong>ขนาดความกว้างและความสูง:</strong> ความกว้างของถ้ำบางแห่งกว้างถึงเกือบ <strong>๑๐๐ เมตร</strong> บางแห่งกว้างเพียง <strong>๒–๓ เมตร</strong> เพดานถ้ำบางแห่งสูงจากพื้นดินเพียง <strong>๑.๕–๒ เมตร</strong> บางแห่งสูงประมาณ <strong>๓๐–๔๐ เมตร</strong> แต่ส่วนใหญ่จะสูงประมาณ <strong>๒–๓ เมตร</strong></li>
+          </ul>
+        </div>
+
+        <!-- 2.2 Dry Caverns -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-heritage border border-ancientGold/30">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="px-3 py-1 rounded-lg bg-ancientGold/20 text-emeraldDeep font-heading font-bold text-sm">ข้อ ๒.๒</span>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-emeraldDeep">พื้นที่ส่วนที่ไม่มีน้ำไหลผ่าน</h3>
+          </div>
+          <ul class="space-y-2.5 text-sm sm:text-base text-emeraldDeep/90 leading-relaxed list-disc pl-5">
+            <li>เปรียบเสมือนบ้านเรือนของราษฎรที่เรียงรายอยู่สองข้างถนนหรือสองฝั่งลำคลอง ทั้งด้านซ้ายและด้านขวามีถ้ำน้อยใหญ่เรียงรายอยู่มากมาย</li>
+            <li>ถ้ำเหล่านี้ไม่มีน้ำไหลผ่านเพราะอยู่ในที่สูง แต่บางแห่งมีน้ำขังอยู่ ซึ่งเกิดจากน้ำที่หยดลงมาจากหินย้อย</li>
+            <li>มีถ้ำใหญ่และสวยงามโดดเด่นอยู่ ๒ ถ้ำ คือ <strong>"ถ้ำคนธรรพ์"</strong> และ <strong>"ถ้ำท้องพระโรง"</strong> โดยสภาพพื้นถ้ำเป็นโคลนเกือบทั้งหมด</li>
+          </ul>
+        </div>
+
+        <!-- 3. Climate -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-heritage border border-emeraldMid/20">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="px-3 py-1 rounded-lg bg-emeraldDeep text-ancientGoldLight font-heading font-bold text-sm">ข้อ ๓</span>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-emeraldDeep">สภาพอากาศภายในถ้ำ</h3>
+          </div>
+          <p class="text-sm sm:text-base text-emeraldDeep/90 leading-relaxed">
+            ภายในถ้ำทะเลรวมทั้งถ้ำบริวารทั้งหลาย <strong>มีอากาศเย็นสบาย มีลมพัดโกรกตลอดเวลา ไม่มีกลิ่นอับ ๆ แต่อย่างใด</strong> เนื่องจากมีช่องทางเข้าออกหลายทาง แม้ถ้ำจะยาวถึงประมาณ ๔ กิโลเมตรก็ตาม <em>(มีเพียง "ถ้ำคนธรรพ์" ที่บางครั้งอากาศค่อนข้างร้อน เฉพาะในช่วงที่ไม่มีลมพัดผ่าน)</em>
+          </p>
+        </div>
+
+        <!-- 4. Lighting -->
+        <div class="bg-emeraldDeep text-limestone rounded-3xl p-6 sm:p-7 shadow-heritage border border-ancientGold/40">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="px-3 py-1 rounded-lg bg-ancientGold text-emeraldDeep font-heading font-bold text-sm">ข้อ ๔</span>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-ancientGoldLight">แสงสว่างภายในถ้ำ ("มืดเหมือนเข้าถ้ำ")</h3>
+          </div>
+          <p class="text-sm sm:text-base text-limestone/90 leading-relaxed">
+            คำเปรียบเปรยที่ว่า <strong>"มืดเหมือนเข้าถ้ำ"</strong> ท่านจะได้พบสัมผัสจริงในถ้ำทะเลแห่งนี้ เพราะภายในมืดยิ่งกว่าคืนเดือนมืด <strong>มืดจนสีขาวของทุกสิ่งทุกอย่างกลายเป็นสีดำ</strong> นักท่องเที่ยวจึงควรมีไฟฉายติดตัวเสมอเมื่อเดินทางเข้าถ้ำ
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: แผนที่และภาพวาดลายเส้นประกอบ (Interactive Maps & Diagrams)  -->
+  <!-- ===================================================================== -->
+  <section id="maps" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="text-seaTeal font-heading font-semibold text-sm uppercase tracking-wider">ส่วนที่ ๓ • แผนที่และภาพวาดลายเส้นประกอบ</span>
+      <h2 class="font-heading font-bold text-2xl sm:text-4xl text-emeraldDeep mt-1">
+        แผนที่ถ้ำทะเลเขากอบและภาพตัดขวางเชิงสำรวจ
+      </h2>
+      <p class="text-emeraldDeep/80 mt-2 text-base sm:text-lg">
+        จำลองจากแผนที่วาดมือ (หน้า ๓), แผนผังยอดเขาสูงสุด (หน้า ๔) และภาพตัดขวางภายในถ้ำ (หน้า ๖) — <strong>คลิกที่หมุดสถานที่บนแผนที่เพื่อดูรายละเอียดแต่ละจุด</strong>
+      </p>
+    </div>
+
+    <!-- 3.1 Interactive Hand-Drawn Style Map (Page 3 Reconstruction) -->
+    <div class="bg-white rounded-3xl shadow-heritage border-2 border-ancientGold/40 overflow-hidden mb-12">
+      <div class="bg-emeraldDeep text-limestone px-6 py-4 flex flex-wrap items-center justify-between gap-4 border-b border-ancientGold/30">
+        <div>
+          <h3 class="font-heading font-bold text-lg sm:text-xl text-ancientGoldLight">๑. แผนที่ถ้ำทะเลเขากอบ (จำลองจากต้นฉบับหน้า ๓)</h3>
+          <p class="text-xs sm:text-sm text-limestone/80">แสดงทิศทางกระแสน้ำ เส้นทางลอดใต้ภูเขา และสถานที่สำคัญครบทั้ง ๒๒ จุด</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs font-heading">
+          <button id="toggle-distances" class="px-3 py-1.5 rounded-lg bg-seaTeal text-white hover:bg-teal-600 transition">ซ่อน/แสดง ระยะทาง</button>
+          <button id="reset-map-selection" class="px-3 py-1.5 rounded-lg bg-emeraldMid text-ancientGoldLight border border-ancientGold/40 hover:bg-ancientGold hover:text-emeraldDeep transition">รีเซ็ตการเลือก</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <!-- SVG Map Canvas -->
+        <div class="lg:col-span-8 bg-[#F4EFE4] p-3 sm:p-6 flex items-center justify-center relative overflow-x-auto">
+          <svg id="khao-kop-map" viewBox="0 0 820 880" class="w-full max-w-[680px] h-auto select-none drop-shadow-sm">
+            <defs>
+              <!-- Cross-hatch pattern for Mountain (ภูเขา) matching original map -->
+              <pattern id="mountainHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                <line x1="0" y1="0" x2="0" y2="12" stroke="#5A5346" stroke-width="1.3"/>
+                <line x1="0" y1="0" x2="12" y2="0" stroke="#5A5346" stroke-width="1.3"/>
+              </pattern>
+              <!-- Water ripple pattern (น้ำ) -->
+              <pattern id="waterPattern" width="20" height="10" patternUnits="userSpaceOnUse">
+                <rect width="20" height="10" fill="#BFE3DF"/>
+                <path d="M2,4 Q6,2 10,4 T18,4" stroke="#287A73" stroke-width="1" fill="none"/>
+                <path d="M0,8 Q5,6 10,8 T20,8" stroke="#287A73" stroke-width="0.8" fill="none"/>
+              </pattern>
+              <!-- Arrowhead marker -->
+              <marker id="flowArrow" markerWidth="7" markerHeight="7" refX="4" refY="3.5" orient="auto">
+                <polygon points="0 0, 7 3.5, 0 7" fill="#122C26"/>
+              </marker>
+            </defs>
+
+            <!-- Background Plain (ที่ราบ) -->
+            <rect x="0" y="0" width="820" height="880" fill="#FAF7F0" rx="16"/>
+
+            <!-- Compass Rose (N, S, E, W) -->
+            <g transform="translate(725, 290)" font-family="Prompt, sans-serif" font-weight="bold" fill="#122C26">
+              <line x1="0" y1="-45" x2="0" y2="45" stroke="#122C26" stroke-width="2"/>
+              <line x1="-40" y1="0" x2="40" y2="0" stroke="#122C26" stroke-width="2"/>
+              <polygon points="0,-50 -6,-36 6,-36" fill="#122C26"/>
+              <text x="0" y="-56" text-anchor="middle" font-size="16">N</text>
+              <text x="0" y="64" text-anchor="middle" font-size="16">S</text>
+              <text x="-52" y="5" text-anchor="middle" font-size="15">W</text>
+              <text x="52" y="5" text-anchor="middle" font-size="15">E</text>
+            </g>
+
+            <!-- Map Legend (สัญลักษณ์แผนที่ตามต้นฉบับ) -->
+            <g transform="translate(525, 75)" font-family="Sarabun, sans-serif" font-size="13" fill="#122C26">
+              <rect x="-10" y="-12" width="165" height="145" rx="8" fill="#FFFDF8" stroke="#C6923A" stroke-width="1.2"/>
+              <!-- ถนน -->
+              <rect x="0" y="0" width="34" height="10" fill="#3D3A35"/>
+              <text x="44" y="9" font-weight="600">ถนน</text>
+              <!-- สะพาน -->
+              <path d="M0,25 L34,25 M4,21 L4,29 M30,21 L30,29" stroke="#122C26" stroke-width="2.5"/>
+              <text x="44" y="29" font-weight="600">สะพาน</text>
+              <!-- น้ำ -->
+              <rect x="0" y="42" width="34" height="12" fill="url(#waterPattern)" stroke="#287A73"/>
+              <text x="44" y="52" font-weight="600">น้ำ</text>
+              <!-- ที่ราบ -->
+              <rect x="0" y="64" width="34" height="12" fill="#FAF7F0" stroke="#7A7365"/>
+              <text x="44" y="74" font-weight="600">ที่ราบ</text>
+              <!-- ภูเขา -->
+              <rect x="0" y="86" width="34" height="12" fill="url(#mountainHatch)" stroke="#3D3A35"/>
+              <text x="44" y="96" font-weight="600">ภูเขา</text>
+              <!-- กระแสน้ำ -->
+              <line x1="30" y1="114" x2="6" y2="114" stroke="#122C26" stroke-width="2" marker-end="url(#flowArrow)"/>
+              <text x="44" y="118" font-weight="600">กระแสน้ำ</text>
+            </g>
+
+            <!-- Bottom Left Legend: Speleothems & River Rocks -->
+            <g transform="translate(30, 745)" font-family="Sarabun, sans-serif" font-size="13" fill="#122C26">
+              <circle cx="32" cy="32" r="28" fill="rgba(198, 146, 58, 0.18)" stroke="#C6923A" stroke-width="1.8" stroke-dasharray="4 2"/>
+              <text x="70" y="28" font-weight="bold">บริเวณที่มีหินงอก</text>
+              <text x="70" y="46" font-weight="bold">หินย้อยงดงาม</text>
+
+              <rect x="215" y="18" width="44" height="16" rx="4" fill="url(#waterPattern)" stroke="#287A73"/>
+              <ellipse cx="226" cy="26" rx="4" ry="3" fill="#4A453D"/>
+              <ellipse cx="242" cy="25" rx="5" ry="3.5" fill="#4A453D"/>
+              <text x="268" y="30" font-weight="bold">หินกลางน้ำ</text>
+            </g>
+
+            <!-- Outer Roads (ถนนรอบภูเขา และทางแยก) -->
+            <!-- Road North to Phetkasem 700m -->
+            <path d="M180,25 L165,170 L110,490 L40,560" stroke="#3D3A35" stroke-width="14" fill="none" stroke-linecap="round"/>
+            <!-- Road Northeast to Khao Phra Sumeru 1,300m -->
+            <path d="M172,135 Q360,95 480,85 L750,65" stroke="#3D3A35" stroke-width="13" fill="none" stroke-linecap="round"/>
+            <!-- Circumferential Road around Khao Kop -->
+            <path d="M172,135 C280,95 450,90 505,175 C530,230 515,310 565,375 C625,445 695,550 675,665 C655,745 520,765 360,720 C210,675 155,610 155,515 C155,465 185,435 200,395 C215,345 165,250 172,135 Z" 
+                  stroke="#3D3A35" stroke-width="11" fill="none"/>
+
+            <!-- Bridges (สะพานวันเดียว 1 & 2 และสะพานคลองตะวันตก) -->
+            <g stroke="#122C26" stroke-width="3" fill="#E5B96B">
+              <!-- สะพานวันเดียว 1 -->
+              <rect x="174" y="148" width="18" height="10" transform="rotate(-25 183 153)"/>
+              <!-- สะพานข้ามคลองตะวันตก -->
+              <rect x="132" y="295" width="22" height="12" transform="rotate(12 143 301)"/>
+              <!-- สะพานวันเดียว 2 -->
+              <rect x="150" y="542" width="18" height="10" transform="rotate(-15 159 547)"/>
+            </g>
+
+            <!-- Outer Canal Ring & Inflow/Outflow Canals (ลำคลองรอบภูเขา) -->
+            <!-- Outer Canal Loop -->
+            <path d="M195,152 C290,115 440,112 490,188 C515,240 500,315 548,378 C605,448 672,545 654,652 C636,722 510,742 365,700 C225,658 176,598 176,512 C176,465 205,435 218,395 C232,345 186,250 195,152 Z" 
+                  stroke="url(#waterPattern)" stroke-width="18" fill="none"/>
+            <!-- West Outflow Canal -->
+            <path d="M225,318 L40,285" stroke="url(#waterPattern)" stroke-width="24" fill="none"/>
+            <!-- East Inflow Canals -->
+            <path d="M685,265 L525,310" stroke="url(#waterPattern)" stroke-width="14" fill="none"/>
+            <path d="M775,515 L655,545" stroke="url(#waterPattern)" stroke-width="16" fill="none"/>
+            <!-- South Inflow Canal -->
+            <path d="M255,795 L325,688" stroke="url(#waterPattern)" stroke-width="14" fill="none"/>
+            <!-- Southeast Inflow Canal -->
+            <path d="M710,765 L645,665" stroke="url(#waterPattern)" stroke-width="16" fill="none"/>
+
+            <!-- Khao Kop Limestone Mountain Mass (ตัวภูเขาเขากอบ) -->
+            <path d="M235,165 C315,130 425,130 470,195 C495,245 480,320 528,382 C582,450 645,540 628,635 C612,700 495,715 365,675 C245,638 202,585 202,510 C202,470 230,440 242,400 C255,350 218,255 235,165 Z" 
+                  fill="url(#mountainHatch)" stroke="#2E2A24" stroke-width="3"/>
+
+            <!-- Subterranean Cave Channels (ลำคลองทะเลใต้ภูเขา) -->
+            <!-- North 700m channel -->
+            <path d="M265,148 Q375,195 505,180" stroke="url(#waterPattern)" stroke-width="18" fill="none" stroke-linecap="round"/>
+            <!-- Main Winding Underground Waterway (1,500m -> 1,000m -> 1,000m -> 800m) -->
+            <path d="M350,175 Q375,260 415,350 T435,480 Q415,535 335,535 Q280,535 285,485 Q290,445 365,435 Q455,425 495,380 Q525,350 475,340 Q425,335 435,410 Q445,495 510,510 L585,495" 
+                  stroke="url(#waterPattern)" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- West branch to Tham Khonthan -->
+            <path d="M225,445 Q310,435 340,475" stroke="url(#waterPattern)" stroke-width="14" fill="none" stroke-linecap="round"/>
+            <!-- South branch to Tham Kung Kang (with rocks) -->
+            <path d="M475,515 Q525,585 570,695" stroke="url(#waterPattern)" stroke-width="15" fill="none" stroke-linecap="round"/>
+            <!-- Rocks in Tham Kung Kang channel -->
+            <g fill="#4A453D">
+              <circle cx="505" cy="560" r="4"/><circle cx="518" cy="575" r="3.5"/>
+              <circle cx="535" cy="610" r="4.5"/><circle cx="548" cy="645" r="4"/>
+              <circle cx="562" cy="675" r="4"/>
+            </g>
+
+            <!-- Speleothem Highlight Circles (วงกลมบริเวณที่มีหินงอกหินย้อยงดงาม) -->
+            <circle cx="315" cy="505" r="36" fill="rgba(198, 146, 58, 0.22)" stroke="#C6923A" stroke-width="2" stroke-dasharray="5 3"/>
+            <circle cx="495" cy="515" r="38" fill="rgba(198, 146, 58, 0.22)" stroke="#C6923A" stroke-width="2" stroke-dasharray="5 3"/>
+
+            <!-- Water Flow Direction Arrows (ลูกศรทิศทางกระแสน้ำ) -->
+            <g stroke="#122C26" stroke-width="1.8" fill="none" marker-end="url(#flowArrow)">
+              <path d="M620,285 L575,297"/>
+              <path d="M725,528 L685,538"/>
+              <path d="M685,725 L665,695"/>
+              <path d="M515,375 L505,330"/>
+              <path d="M465,152 L420,135"/>
+              <path d="M260,132 L215,148"/>
+              <path d="M185,310 L110,297"/>
+              <path d="M395,295 L378,255"/>
+              <path d="M415,495 L385,522"/>
+              <path d="M295,465 L250,455"/>
+              <path d="M265,660 L215,615"/>
+            </g>
+
+            <!-- Distance Labels inside Cave (ระยะทางสายน้ำใต้ภูเขา) -->
+            <g id="map-distance-labels" font-family="Prompt, sans-serif" font-size="12" font-weight="bold" fill="#122C26">
+              <rect x="355" y="166" width="64" height="18" rx="4" fill="#FFFDF8" opacity="0.9"/>
+              <text x="387" y="179" text-anchor="middle">๗๐๐ เมตร</text>
+
+              <rect x="372" y="295" width="76" height="18" rx="4" fill="#FFFDF8" opacity="0.9"/>
+              <text x="410" y="308" text-anchor="middle">๑,๕๐๐ เมตร</text>
+
+              <rect x="325" y="422" width="76" height="18" rx="4" fill="#FFFDF8" opacity="0.9"/>
+              <text x="363" y="435" text-anchor="middle">๑,๐๐๐ เมตร</text>
+
+              <rect x="448" y="410" width="76" height="18" rx="4" fill="#FFFDF8" opacity="0.9"/>
+              <text x="486" y="423" text-anchor="middle">๑,๐๐๐ เมตร</text>
+
+              <rect x="498" y="605" width="68" height="18" rx="4" fill="#FFFDF8" opacity="0.9"/>
+              <text x="532" y="618" text-anchor="middle">๘๐๐ เมตร</text>
+            </g>
+
+            <!-- External Direction Text Labels -->
+            <g font-family="Prompt, sans-serif" font-size="12" font-weight="600" fill="#122C26">
+              <text x="195" y="35">↑ ไปถนนเพชรเกษม ๗๐๐ เมตร</text>
+              <text x="515" y="52">ไปเขาพระสุเมรุ (เขาหัวแตก) ๑,๓๐๐ เมตร →</text>
+              <text x="18" y="585">↙ ไปเขาหัวแหวน</text>
+            </g>
+
+            <!-- Interactive Landmark Pins Container (Populated by JS for clean event handling) -->
+            <g id="map-pins-layer"></g>
+          </svg>
+        </div>
+
+        <!-- Right Side: Interactive Landmark Details Panel -->
+        <div class="lg:col-span-4 bg-limestone p-6 sm:p-8 border-t lg:border-t-0 lg:border-l border-ancientGold/30 flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-ancientGold/20 text-emeraldDeep text-xs font-heading font-semibold mb-3">
+              <span>ข้อมูลจุดสำคัญบนแผนที่</span>
+            </div>
+            
+            <div id="landmark-detail-card" class="bg-white rounded-2xl p-5 border border-ancientGold/40 shadow-sm mb-6">
+              <div class="flex items-start justify-between gap-2">
+                <h4 id="lm-title" class="font-heading font-bold text-xl text-emeraldDeep">เลือกจุดบนแผนที่เพื่อสำรวจ</h4>
+                <span id="lm-zone" class="px-2.5 py-0.5 rounded-md bg-seaTeal/15 text-seaTeal text-xs font-heading font-semibold shrink-0">ภาพรวม</span>
+              </div>
+              <p id="lm-desc" class="text-sm sm:text-base text-emeraldDeep/85 mt-3 leading-relaxed">
+                แผนที่ฉบับนี้บันทึกเส้นทางสายน้ำใต้ภูเขาเขากอบความยาวรวมประมาณ ๔ กิโลเมตร แสดงตำแหน่งถ้ำบริวาร สะพานวันเดียว จุดชมหินงอกหินย้อย และทางเข้าออกทั้ง ๗ ช่องทาง แตะหรือคลิกที่หมุดสีทอง/สีเขียวมรกตบนแผนที่เพื่ออ่านรายละเอียดแต่ละจุด
+              </p>
+            </div>
+
+            <!-- Quick Selector Pills for Mobile & Desktop -->
+            <div>
+              <span class="text-xs font-heading font-semibold text-emeraldDeep/70 uppercase block mb-2.5">รายชื่อสถานที่ทั้งหมดในแผนที่ (คลิกเพื่อดู):</span>
+              <div id="landmark-pills" class="flex flex-wrap gap-1.5 max-h-[340px] overflow-y-auto pr-1">
+                <!-- Populated via JS -->
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-ancientGold/25 text-xs text-emeraldDeep/70">
+            * วงกลมเส้นประสีทองแสดงบริเวณที่มีหินงอกหินย้อยงดงาม (บริเวณถ้ำคนธรรพ์ และถ้ำท้องพระโรง/ถ้ำบาดาล)
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3.2 Summit Diagram (Page 4) & 3.3 Cave Cross-Sections (Page 6) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <!-- Summit Top View (Page 4) -->
+      <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 shadow-heritage border border-ancientGold/30 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-heading font-semibold text-seaTeal uppercase">ภาพประกอบหน้า ๔ • ยอดเขาสูงสุด</span>
+          <h3 class="font-heading font-bold text-xl text-emeraldDeep mt-1">๒. แผนผังลักษณะยอดเขาสูงสุด (๕ ไร่)</h3>
+          <p class="text-sm text-emeraldDeep/80 mt-2 leading-relaxed">
+            บนยอดสูงสุดมีพื้นที่ราบสลับกับลานหินแตกเนื้อที่ประมาณ ๕ ไร่ มีลักษณะคล้าย <strong>หัวตะปูเกลียว</strong> คือเกือบกลม มีร่องตรงกลางลึกประมาณ ๒๐ เมตร
+          </p>
+        </div>
+
+        <div class="my-6 bg-limestone rounded-2xl p-4 border border-emeraldDeep/10 flex items-center justify-center">
+          <svg viewBox="0 0 340 320" class="w-full max-w-[290px] h-auto">
+            <!-- Cardinal Directions -->
+            <text x="170" y="24" text-anchor="middle" font-family="Prompt" font-weight="bold" font-size="16" fill="#122C26">N</text>
+            <text x="170" y="308" text-anchor="middle" font-family="Prompt" font-weight="bold" font-size="16" fill="#122C26">S</text>
+            <text x="20" y="165" text-anchor="middle" font-family="Prompt" font-weight="bold" font-size="16" fill="#122C26">W</text>
+            <text x="320" y="165" text-anchor="middle" font-family="Prompt" font-weight="bold" font-size="16" fill="#122C26">E</text>
+
+            <!-- Screw-head shape (เกือบกลม มีร่องตรงกลาง) -->
+            <path d="M75,142 A98,98 0 0,1 265,142 L265,148 L75,148 Z" fill="#E3DAC6" stroke="#122C26" stroke-width="2.5"/>
+            <path d="M75,172 L265,172 L265,178 A98,98 0 0,1 75,178 Z" fill="#E3DAC6" stroke="#122C26" stroke-width="2.5"/>
+            <!-- Central Groove (ร่องกลางลึก 20 ม.) -->
+            <rect x="75" y="148" width="190" height="24" fill="#2B3A36" stroke="#122C26" stroke-width="2"/>
+
+            <!-- Fractured rock lines -->
+            <path d="M115,95 L135,120 L155,105 M205,92 L190,125 M120,220 L145,195 M215,215 L195,190 L225,185" stroke="#5A5346" stroke-width="1.5" fill="none"/>
+
+            <!-- Labels -->
+            <text x="170" y="112" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="14" fill="#122C26">ลานหินแตก</text>
+            <text x="170" y="164" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="12" fill="#FAF7F0">ร่องกลางลึกประมาณ ๒๐ เมตร</text>
+            <text x="170" y="218" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="14" fill="#122C26">ลานหินแตก</text>
+          </svg>
+        </div>
+
+        <div class="text-xs text-emeraldDeep/75 bg-limestoneDark/60 p-3 rounded-xl">
+          * ส่วนยอดเขาอื่น ๆ อีก ๔–๕ ยอด มียอดแหลมเกือบเป็นรูปปิรามิด
+        </div>
+      </div>
+
+      <!-- Cave Cross Sections (Page 6) -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-heritage border border-ancientGold/30">
+        <span class="text-xs font-heading font-semibold text-seaTeal uppercase">ภาพประกอบหน้า ๖ • ภาพวาดลายเส้นดินสอ</span>
+        <h3 class="font-heading font-bold text-xl text-emeraldDeep mt-1">๓. "ภาพตัดขวางในถ้ำโดยทั่วไป" (๓ ลักษณะ)</h3>
+        <p class="text-sm text-emeraldDeep/80 mt-2 mb-5 leading-relaxed">
+          ภาพวาดลายเส้นแสดงรูปตัดขวางของโพรงถ้ำทะเลเขากอบ ๓ ลักษณะ พร้อมระบุตำแหน่ง <strong>เพดานถ้ำ, ผนังถ้ำ, ระดับน้ำ และชั้นโคลน</strong>
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <!-- Cross Section 1: Slanted Ceiling -->
+          <div class="bg-[#F7F4EC] rounded-2xl p-3 border border-emeraldDeep/15 text-center">
+            <svg viewBox="0 0 240 210" class="w-full h-auto">
+              <rect width="240" height="210" fill="#D5D0C5" rx="8"/>
+              <!-- Cavern 1 -->
+              <path d="M22,125 Q20,75 110,48 Q185,26 218,32 Q205,95 175,135 Q135,162 75,158 Q30,152 22,125 Z" fill="#FAF7F0" stroke="#2D2A26" stroke-width="2"/>
+              <!-- Water line -->
+              <line x1="23" y1="126" x2="180" y2="126" stroke="#287A73" stroke-width="1.5" stroke-dasharray="6 4"/>
+              <!-- Mud layer -->
+              <path d="M25,134 Q80,152 175,135 Q135,162 75,158 Q32,152 25,134 Z" fill="#8C7B65" stroke="#2D2A26" stroke-width="1.2"/>
+              <circle cx="55" cy="146" r="1.5" fill="#2D2A26"/><circle cx="85" cy="150" r="1.8" fill="#2D2A26"/><circle cx="120" cy="147" r="1.5" fill="#2D2A26"/>
+              <!-- Labels -->
+              <text x="115" y="75" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="13" fill="#122C26" transform="rotate(-14 115 75)">เพดานถ้ำ</text>
+              <text x="215" y="95" text-anchor="end" font-family="Sarabun" font-weight="bold" font-size="12" fill="#122C26">ผนังถ้ำ</text>
+              <text x="115" y="138" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="13" fill="#125852">น้ำ</text>
+              <text x="56" y="143" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="12" fill="#2D2216">โคลน</text>
+            </svg>
+            <span class="text-xs font-heading font-semibold text-emeraldDeep mt-2 block">ลักษณะที่ ๑: เพดานถ้ำลาดเอียง</span>
+          </div>
+
+          <!-- Cross Section 2: Domed Ceiling -->
+          <div class="bg-[#F7F4EC] rounded-2xl p-3 border border-emeraldDeep/15 text-center">
+            <svg viewBox="0 0 240 210" class="w-full h-auto">
+              <rect width="240" height="210" fill="#D5D0C5" rx="8"/>
+              <!-- Cavern 2 -->
+              <path d="M20,115 Q25,75 105,42 Q145,62 195,78 Q222,95 212,122 Q175,156 105,158 Q35,155 20,115 Z" fill="#FAF7F0" stroke="#2D2A26" stroke-width="2"/>
+              <!-- Water line -->
+              <line x1="22" y1="118" x2="212" y2="118" stroke="#287A73" stroke-width="1.5" stroke-dasharray="6 4"/>
+              <!-- Mud layer -->
+              <path d="M26,128 Q105,152 206,126 Q175,156 105,158 Q38,155 26,128 Z" fill="#8C7B65" stroke="#2D2A26" stroke-width="1.2"/>
+              <circle cx="70" cy="145" r="1.6" fill="#2D2A26"/><circle cx="115" cy="149" r="1.8" fill="#2D2A26"/><circle cx="165" cy="142" r="1.5" fill="#2D2A26"/>
+              <!-- Labels -->
+              <text x="85" y="75" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="13" fill="#122C26" transform="rotate(-18 85 75)">เพดานถ้ำ</text>
+              <text x="228" y="102" text-anchor="end" font-family="Sarabun" font-weight="bold" font-size="12" fill="#122C26">ผนังถ้ำ</text>
+              <text x="95" y="132" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="13" fill="#125852">น้ำ</text>
+              <text x="155" y="138" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="12" fill="#2D2216">โคลน</text>
+            </svg>
+            <span class="text-xs font-heading font-semibold text-emeraldDeep mt-2 block">ลักษณะที่ ๒: เพดานโค้งมนยอดแหลม</span>
+          </div>
+
+          <!-- Cross Section 3: Notched / Fissured Ceiling & Uneven Floor -->
+          <div class="bg-[#F7F4EC] rounded-2xl p-3 border border-emeraldDeep/15 text-center">
+            <svg viewBox="0 0 240 210" class="w-full h-auto">
+              <rect width="240" height="210" fill="#D5D0C5" rx="8"/>
+              <!-- Cavern 3 -->
+              <path d="M16,120 Q28,65 115,36 L122,72 L138,72 L145,42 Q205,48 216,75 L224,95 Q218,142 175,156 L152,145 Q115,172 65,160 Q22,145 16,120 Z" fill="#FAF7F0" stroke="#2D2A26" stroke-width="2"/>
+              <!-- Water line -->
+              <line x1="20" y1="128" x2="205" y2="128" stroke="#287A73" stroke-width="1.5" stroke-dasharray="6 4"/>
+              <!-- Mud layer -->
+              <path d="M18,122 Q55,148 95,158 Q60,164 25,140 Z" fill="#8C7B65" stroke="#2D2A26" stroke-width="1.2"/>
+              <path d="M158,146 Q185,148 202,135 Q190,152 175,156 Z" fill="#8C7B65" stroke="#2D2A26" stroke-width="1.2"/>
+              <!-- Labels -->
+              <text x="78" y="68" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="13" fill="#122C26" transform="rotate(-16 78 68)">เพดานถ้ำ</text>
+              <text x="232" y="116" text-anchor="end" font-family="Sarabun" font-weight="bold" font-size="12" fill="#122C26">ผนังถ้ำ</text>
+              <text x="115" y="142" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="13" fill="#125852">น้ำ</text>
+              <text x="45" y="122" text-anchor="middle" font-family="Sarabun" font-weight="bold" font-size="12" fill="#2D2216">โคลน</text>
+            </svg>
+            <span class="text-xs font-heading font-semibold text-emeraldDeep mt-2 block">ลักษณะที่ ๓: โพรงสูงมีร่องหินเว้า</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 4: ระบบนิเวศ สัตว์ป่า 17 ชนิด พันธุ์ไม้ 7 ชนิด และข้อปฏิบัติ 7 ประการ -->
+  <!-- ===================================================================== -->
+  <section id="ecology" class="py-16 md:py-24 bg-limestoneDark/70 border-y border-ancientGold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-seaTeal font-heading font-semibold text-sm uppercase tracking-wider">ส่วนที่ ๔ • ระบบนิเวศและความเชื่อ</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-4xl text-emeraldDeep mt-1">
+          สัตว์ป่า ๑๗ ชนิด พันธุ์ไม้ ๗ ชนิด และข้อปฏิบัติ ๗ ประการ
+        </h2>
+      </div>
+
+      <!-- Origin of WANG THUNA SEA CAVE Highlight Banner -->
+      <div class="bg-gradient-to-r from-emeraldDeep via-emeraldMid to-seaTeal text-limestone rounded-3xl p-6 sm:p-8 mb-12 shadow-heritage border border-ancientGold/40 flex flex-col md:flex-row items-center gap-6">
+        <div class="w-20 h-20 rounded-2xl bg-ancientGold/20 border border-ancientGold flex items-center justify-center shrink-0">
+          <!-- Stylized Pla Tu Na (Eel-like fish) SVG -->
+          <svg class="w-14 h-14 text-ancientGoldLight" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M8,36 C16,22 26,44 36,30 C44,18 52,26 58,28 C52,32 46,38 36,36 C26,34 18,48 8,36 Z" fill="rgba(229,185,107,0.2)"/>
+            <circle cx="51" cy="27" r="1.5" fill="currentColor"/>
+            <path d="M46,25 Q44,21 42,24" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="text-xs font-heading uppercase tracking-widest text-ancientGoldLight">ที่มาของชื่อสากล • WANG THUNA SEA CAVE</span>
+          <h3 class="font-heading font-bold text-xl sm:text-2xl text-white mt-1">
+            ทำไมจึงชื่อ "วังตูหนาซีเคฟ" (WANGTHUNA SEA CAVE)?
+          </h3>
+          <p class="text-sm sm:text-base text-limestone/90 mt-2 leading-relaxed">
+            "ถ้ำทะเลเขากอบ" ได้ชื่อในภาษาอังกฤษว่า <strong>WANGTHUNA SEA CAVE (วังตูหนาซีเคฟ)</strong> เพราะว่าภายในถ้ำทะเลมี <strong>ปลาตูหนา (หรือปลาสะแงะ หรือปลาไหลหู)</strong> อาศัยอยู่เป็นจำนวนมาก บางครั้งจะขึ้นมาหาอาหารอยู่บนโคลน และแหล่งอาศัยแหล่งใหญ่ของปลาตูหนาอยู่ใน <strong>ถ้ำ "วังตูหนา"</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- 17 Wildlife Species Grid -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-heritage border border-ancientGold/25 mb-10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <div>
+            <h3 class="font-heading font-bold text-xl sm:text-2xl text-emeraldDeep">๕. สัตว์ภายในถ้ำทะเลเขากอบ (ครบทั้ง ๑๗ ชนิด)</h3>
+            <p class="text-sm text-emeraldDeep/75">ความหลากหลายทางชีวภาพทั้งสัตว์ปีก สัตว์เลื้อยคลาน สัตว์เลี้ยงลูกด้วยนม และสัตว์น้ำ</p>
+          </div>
+          <input id="wildlife-search" type="text" placeholder="ค้นหาชื่อสัตว์ (เช่น ปลาตูหนา, งูเผือก, ค้างคาว)..." class="px-4 py-2 rounded-xl border border-emeraldDeep/20 bg-limestone text-sm focus:outline-none focus:border-seaTeal w-full sm:w-72" />
+        </div>
+
+        <div id="wildlife-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5">
+          <!-- Populated via JS with all 17 exact species -->
+        </div>
+      </div>
+
+      <!-- 7 Plants & 7 Sacred Rules -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- 6. Plants (7 species) -->
+        <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 shadow-heritage border border-seaTeal/25">
+          <span class="text-xs font-heading font-semibold text-seaTeal uppercase">ข้อ ๖ • พรรณพฤกษา</span>
+          <h3 class="font-heading font-bold text-xl sm:text-2xl text-emeraldDeep mt-1 mb-3">
+            พันธุ์ไม้ต่าง ๆ (ป่าดงดิบโซนร้อน ๗ ชนิด)
+          </h3>
+          <p class="text-sm sm:text-base text-emeraldDeep/85 mb-5 leading-relaxed">
+            ทั้งบนภูเขาและที่ราบเชิงเขา ประกอบขึ้นด้วยโขดหิน เพิงผา มีพันธุ์ไม้นานาชนิด เช่นเดียวกับป่าดงดิบโซนร้อนโดยทั่วไป ได้แก่:
+          </p>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-limestone border border-seaTeal/20">
+              <span class="w-8 h-8 rounded-full bg-seaTeal text-white font-heading font-bold text-xs flex items-center justify-center shrink-0">๑</span>
+              <span class="font-heading font-semibold text-emeraldDeep">ไทร</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-limestone border border-seaTeal/20">
+              <span class="w-8 h-8 rounded-full bg-seaTeal text-white font-heading font-bold text-xs flex items-center justify-center shrink-0">๒</span>
+              <span class="font-heading font-semibold text-emeraldDeep">หลุมพอ</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-limestone border border-seaTeal/20">
+              <span class="w-8 h-8 rounded-full bg-seaTeal text-white font-heading font-bold text-xs flex items-center justify-center shrink-0">๓</span>
+              <span class="font-heading font-semibold text-emeraldDeep">ตะเคียน</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-limestone border border-seaTeal/20">
+              <span class="w-8 h-8 rounded-full bg-seaTeal text-white font-heading font-bold text-xs flex items-center justify-center shrink-0">๔</span>
+              <span class="font-heading font-semibold text-emeraldDeep">กล้วยป่า</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-limestone border border-seaTeal/20">
+              <span class="w-8 h-8 rounded-full bg-seaTeal text-white font-heading font-bold text-xs flex items-center justify-center shrink-0">๕</span>
+              <span class="font-heading font-semibold text-emeraldDeep">ไผ่</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-limestone border border-seaTeal/20">
+              <span class="w-8 h-8 rounded-full bg-seaTeal text-white font-heading font-bold text-xs flex items-center justify-center shrink-0">๖</span>
+              <span class="font-heading font-semibold text-emeraldDeep">กล้วยไม้</span>
+            </div>
+            <div class="col-span-2 flex items-center gap-3 p-3 rounded-2xl bg-limestone border border-seaTeal/20">
+              <span class="w-8 h-8 rounded-full bg-seaTeal text-white font-heading font-bold text-xs flex items-center justify-center shrink-0">๗</span>
+              <span class="font-heading font-semibold text-emeraldDeep">ตะบองเพชร</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Sacred Entities & 7 Rules -->
+        <div class="lg:col-span-7 bg-emeraldDeep text-limestone rounded-3xl p-6 sm:p-8 shadow-heritage border-2 border-ancientGold/50">
+          <span class="text-xs font-heading font-semibold text-ancientGoldLight uppercase">ข้อ ๗ • สิ่งศักดิ์สิทธิ์และศีลธรรม</span>
+          <h3 class="font-heading font-bold text-xl sm:text-2xl text-white mt-1 mb-3">
+            ข้อพึงปฏิบัติ ๗ ประการ เคารพ "ทวดเขากอบ" และ "เจ้าแม่กวนอิม"
+          </h3>
+          <p class="text-sm sm:text-base text-limestone/90 mb-5 leading-relaxed">
+            นักท่องเที่ยวที่เดินทางเข้าถ้ำ หรือขึ้นภูเขาจะต้องท่องเที่ยวด้วยความสำรวม เคารพใน <strong>"ทวดเขากอบ"</strong> และ <strong>"เจ้าแม่กวนอิม"</strong> มีข้อพึงปฏิบัติ ๗ ข้อ ดังนี้:
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm sm:text-base">
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-emeraldMid/90 border border-ancientGold/30">
+              <span class="px-2 py-0.5 rounded bg-ancientGold text-emeraldDeep font-heading font-bold text-xs mt-0.5">๑</span>
+              <span>สักการะสิ่งศักดิ์สิทธิ์หน้าถ้ำ</span>
+            </div>
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-emeraldMid/90 border border-ancientGold/30">
+              <span class="px-2 py-0.5 rounded bg-ancientGold text-emeraldDeep font-heading font-bold text-xs mt-0.5">๒</span>
+              <span>ไม่ดื่มสุราในถ้ำ</span>
+            </div>
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-emeraldMid/90 border border-ancientGold/30">
+              <span class="px-2 py-0.5 rounded bg-ancientGold text-emeraldDeep font-heading font-bold text-xs mt-0.5">๓</span>
+              <span>ไม่พูดคำหยาบหรือไม่เป็นมงคล</span>
+            </div>
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-emeraldMid/90 border border-ancientGold/30">
+              <span class="px-2 py-0.5 rounded bg-ancientGold text-emeraldDeep font-heading font-bold text-xs mt-0.5">๔</span>
+              <span>ไม่หยิบฉวยสิ่งใด ๆ ในถ้ำไปเป็นของตนเอง</span>
+            </div>
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-emeraldMid/90 border border-ancientGold/30">
+              <span class="px-2 py-0.5 rounded bg-ancientGold text-emeraldDeep font-heading font-bold text-xs mt-0.5">๕</span>
+              <span>ไม่กระทำผิดทางเพศภายในถ้ำ</span>
+            </div>
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-emeraldMid/90 border border-ancientGold/30">
+              <span class="px-2 py-0.5 rounded bg-ancientGold text-emeraldDeep font-heading font-bold text-xs mt-0.5">๖</span>
+              <span>ไม่ทิ้งขยะหรือสิ่งสกปรกภายในถ้ำ</span>
+            </div>
+            <div class="sm:col-span-2 flex items-start gap-3 p-3 rounded-xl bg-emeraldMid/90 border border-ancientGold/30">
+              <span class="px-2 py-0.5 rounded bg-ancientGold text-emeraldDeep font-heading font-bold text-xs mt-0.5">๗</span>
+              <span>ไม่ทำร้ายสัตว์ใด ๆ ในถ้ำ</span>
+            </div>
+          </div>
+
+          <div class="mt-5 p-4 rounded-2xl bg-ancientGold/20 border border-ancientGold text-ancientGoldLight text-sm sm:text-base font-medium">
+            "คือต้องไม่ละเมิดศีลทั้ง ๕ ข้อ นั่นเอง แล้วท่านจะเที่ยวถ้ำได้ปลอดภัย ออกจากถ้ำท่านจะแข็งแรง สุขภาพดี อายุยืน"
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 5: คลังภาพถ่ายประวัติศาสตร์การสำรวจ พ.ศ. 2538 (36 Photos)      -->
+  <!-- ===================================================================== -->
+  <section id="gallery" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <span class="text-seaTeal font-heading font-semibold text-sm uppercase tracking-wider">ส่วนที่ ๕ • คลังภาพถ่ายฟิล์มประวัติศาสตร์ พ.ศ. ๒๕๓๘</span>
+      <h2 class="font-heading font-bold text-2xl sm:text-4xl text-emeraldDeep mt-1">
+        บันทึกการลงพื้นที่สำรวจถ้ำเลเขากอบ (หน้า ๙–๑๐ และ ๑๓–๒๓)
+      </h2>
+      <p class="text-emeraldDeep/80 mt-2 text-base sm:text-lg">
+        ภาพจำลองเหตุการณ์จากฟิล์มขาวดำต้นฉบับของคณะนายอำเภอห้วยยอด วันที่ ๘, ๑๒ และ ๑๕ มกราคม พ.ศ. ๒๕๓๘ ครบทั้ง ๑๓ หน้าอัลบั้ม (๓๖ ภาพย่อย) — <strong>คลิกที่ภาพเพื่อขยายดูรายละเอียด</strong>
+      </p>
+    </div>
+
+    <!-- Category Filter Buttons -->
+    <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-8 font-heading text-xs sm:text-sm">
+      <button data-filter="all" class="gallery-filter-btn active px-4 py-2 rounded-full bg-emeraldDeep text-ancientGoldLight font-semibold shadow-sm transition">
+        ทั้งหมด (๓๖ ภาพ)
+      </button>
+      <button data-filter="cave-boat" class="gallery-filter-btn px-4 py-2 rounded-full bg-white text-emeraldDeep border border-emeraldDeep/20 hover:border-seaTeal transition">
+        สำรวจโถงถ้ำและล่องเรือ
+      </button>
+      <button data-filter="speleothem" class="gallery-filter-btn px-4 py-2 rounded-full bg-white text-emeraldDeep border border-emeraldDeep/20 hover:border-seaTeal transition">
+        หินงอกหินย้อย
+      </button>
+      <button data-filter="exterior-summit" class="gallery-filter-btn px-4 py-2 rounded-full bg-white text-emeraldDeep border border-emeraldDeep/20 hover:border-seaTeal transition">
+        ทิวทัศน์ภายนอกและยอดเขา
+      </button>
+    </div>
+
+    <!-- Archival Photo Grid -->
+    <div id="archival-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Populated via JS with all 36 archival scenes -->
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 6: ตำนานถ้ำทะเลเขากอบ ฉบับคำกลอนเต็ม (8 Chapters)             -->
+  <!-- ===================================================================== -->
+  <section id="legend" class="py-16 md:py-24 bg-emerald-cave text-limestone border-t-4 border-ancientGold">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-ancientGoldLight font-heading font-semibold text-sm uppercase tracking-wider">ส่วนที่ ๖ • วรรณกรรมท้องถิ่นฉบับสมบูรณ์</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-4xl text-white mt-1">
+          ตำนานถ้ำทะเลเขากอบ (ฉบับคำกลอนเต็ม ๘ หน้า)
+        </h2>
+        <p class="text-limestone/85 mt-2 text-base sm:text-lg">
+          ประพันธ์โดย <strong>นายนิตย์ สีห์วรางกูร</strong> นายอำเภอห้วยยอด • ถ่ายทอดเรื่องราวความรักของพญากอบและนางศรีขัน การกำเนิดผานางคอย เขาหัวแตก เลสองห้อง และคำทำนายแห่งความรุ่งเรือง
+        </p>
+      </div>
+
+      <!-- Reader Controls: Chapter Selector & Font Size -->
+      <div class="bg-emeraldDeep/90 border border-ancientGold/40 rounded-2xl p-4 sm:p-5 mb-8 shadow-xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-ancientGold/20">
+          <div class="flex items-center gap-2">
+            <span class="text-xs sm:text-sm font-heading text-ancientGoldLight">เลือกอ่านตามตอน:</span>
+            <button id="btn-show-all-chapters" class="px-3.5 py-1.5 rounded-lg bg-ancientGold text-emeraldDeep font-heading font-bold text-xs sm:text-sm hover:bg-ancientGoldLight transition">
+              แสดงทั้งหมด ๘ ตอน
+            </button>
+          </div>
+          <div class="flex items-center gap-2 self-start md:self-auto">
+            <span class="text-xs font-heading text-limestone/80">ขนาดตัวอักษรบทกลอน:</span>
+            <button id="font-dec" class="w-8 h-8 rounded-lg bg-emeraldMid border border-ancientGold/40 text-limestone hover:text-ancientGoldLight font-heading font-bold">ก-</button>
+            <button id="font-inc" class="w-8 h-8 rounded-lg bg-emeraldMid border border-ancientGold/40 text-limestone hover:text-ancientGoldLight font-heading font-bold">ก+</button>
+          </div>
+        </div>
+
+        <!-- 8 Chapter Buttons -->
+        <div id="chapter-tabs" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 pt-4 font-heading text-xs">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+
+      <!-- Poem Content Display Area -->
+      <div id="poem-container" class="space-y-8">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER (ข้อความบังคับ: จัดทำโดยงานพัฒนาการท่องเที่ยว องค์การบริหารส่วนตำบลเขากอบ) -->
+  <!-- ===================================================================== -->
+  <footer class="bg-[#0B1C18] text-limestone border-t-2 border-ancientGold/60 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-limestone/15">
+        <div class="text-center md:text-left">
+          <div class="font-heading font-bold text-xl sm:text-2xl text-ancientGoldLight">
+            ประวัติความเป็นมาของถ้ำเลเขากอบ
+          </div>
+          <p class="text-sm text-limestone/80 mt-1">
+            ถ้ำทะเลเขากอบ (WANG THUNA SEA CAVE) หมู่ที่ ๑, ๑๐ ตำบลเขากอบ อำเภอห้วยยอด จังหวัดตรัง
+          </p>
+          <p class="text-xs text-limestone/60 mt-1">
+            อ้างอิงเอกสารต้นฉบับ: นายนิตย์ สีห์วรางกูร นายอำเภอห้วยยอด (๑ กุมภาพันธ์ ๒๕๓๘)
+          </p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3 text-xs sm:text-sm font-heading">
+          <a href="#top" class="px-4 py-2 rounded-full bg-emeraldMid hover:bg-seaTeal text-limestone transition">ด้านบนสุด</a>
+          <a href="#maps" class="px-4 py-2 rounded-full bg-emeraldMid hover:bg-seaTeal text-limestone transition">แผนที่ถ้ำ</a>
+          <a href="#gallery" class="px-4 py-2 rounded-full bg-emeraldMid hover:bg-seaTeal text-limestone transition">ภาพถ่าย ๒๕๓๘</a>
+          <a href="#legend" class="px-4 py-2 rounded-full bg-emeraldMid hover:bg-seaTeal text-limestone transition">ตำนานคำกลอน</a>
+        </div>
+      </div>
+
+      <!-- Mandatory Footer Credit Line -->
+      <div class="pt-8 text-center">
+        <div class="inline-block px-6 py-3 rounded-2xl bg-emeraldDeep border border-ancientGold/50 shadow-goldGlow">
+          <p class="font-heading font-bold text-base sm:text-lg md:text-xl text-ancientGoldLight tracking-wide">
+            จัดทำโดยงานพัฒนาการท่องเที่ยว องค์การบริหารส่วนตำบลเขากอบ
+          </p>
+        </div>
+        <p class="text-xs text-limestone/50 mt-4">
+          อนุรักษ์และเผยแพร่มรดกทางธรรมชาติ ประวัติศาสตร์ และวรรณกรรมท้องถิ่นตำบลเขากอบ อำเภอห้วยยอด จังหวัดตรัง
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- LIGHTBOX MODAL FOR ARCHIVAL PHOTOS                                    -->
+  <!-- ===================================================================== -->
+  <div id="photo-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-emeraldDeep border-2 border-ancientGold/60 rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl text-limestone relative">
+      <!-- Close Button -->
+      <button id="modal-close" aria-label="ปิดหน้าต่างขยายภาพ" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-black/60 hover:bg-ancientGold hover:text-emeraldDeep text-white flex items-center justify-center transition">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+
+      <!-- Modal Visual Canvas -->
+      <div id="modal-svg-container" class="w-full bg-[#161614] p-4 sm:p-6 flex items-center justify-center border-b border-ancientGold/30">
+        <!-- SVG injected dynamically -->
+      </div>
+
+      <!-- Modal Caption & Navigation -->
+      <div class="p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span id="modal-badge" class="px-3 py-1 rounded-full bg-ancientGold/20 text-ancientGoldLight text-xs font-heading font-semibold">หน้า ๙</span>
+          <span id="modal-date" class="film-date-stamp text-sm">'95 1 12</span>
+        </div>
+        <h3 id="modal-title" class="font-heading font-bold text-lg sm:text-xl text-white">หัวข้อภาพ</h3>
+        <p id="modal-caption" class="text-sm sm:text-base text-limestone/90 mt-2 leading-relaxed">คำบรรยาย</p>
+
+        <div class="flex items-center justify-between mt-6 pt-4 border-t border-limestone/15">
+          <button id="modal-prev" class="px-4 py-2 rounded-xl bg-emeraldMid hover:bg-seaTeal text-sm font-heading flex items-center gap-1.5 transition">
+            <span>← ภาพก่อนหน้า</span>
+          </button>
+          <span id="modal-counter" class="text-xs font-heading text-limestone/70">๑ / ๓๖</span>
+          <button id="modal-next" class="px-4 py-2 rounded-xl bg-emeraldMid hover:bg-seaTeal text-sm font-heading flex items-center gap-1.5 transition">
+            <span>ภาพถัดไป →</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Floating Button -->
+  <button id="back-to-top" aria-label="กลับขึ้นด้านบน" class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-ancientGold hover:bg-ancientGoldLight text-emeraldDeep shadow-goldGlow flex items-center justify-center transition-transform hover:scale-110">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT DATA & INTERACTIVE CONTROLLERS                             -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // -------------------------------------------------------------------
+      // 0. AUTHOR EXPEDITION PHOTO HANDLER (IMAGE + FALLBACK CANVAS + UPLOAD)
+      // -------------------------------------------------------------------
+      const authorImg = document.getElementById('author-expedition-img');
+      const authorCanvas = document.getElementById('author-expedition-canvas');
+      const authorUpload = document.getElementById('author-photo-upload');
+      const authorReset = document.getElementById('author-photo-reset');
+      const DEFAULT_AUTHOR_SRC = 'Screenshot 2026-11-27 132816.jpg';
+      const STORAGE_KEY_AUTHOR_IMG = 'khao_kop_author_expedition_photo_v1';
+
+      function renderExpeditionFallbackCanvas(canvas) {
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        const w = canvas.width;
+        const h = canvas.height;
+
+        // 1. Dark cave interior background gradient
+        const bgGrad = ctx.createLinearGradient(0, 0, 0, h);
+        bgGrad.addColorStop(0, '#1e1e1c');
+        bgGrad.addColorStop(0.58, '#2b2a27');
+        bgGrad.addColorStop(1, '#4a4842');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, w, h);
+
+        // 2. Stalactite tip at upper right
+        ctx.fillStyle = '#8b877c';
+        ctx.beginPath();
+        ctx.moveTo(w * 0.83, 0);
+        ctx.lineTo(w * 0.91, 0);
+        ctx.lineTo(w * 0.87, h * 0.19);
+        ctx.closePath();
+        ctx.fill();
+
+        // 3. Cave stream water surface & flash reflections in foreground
+        const waterGrad = ctx.createLinearGradient(0, h * 0.56, 0, h);
+        waterGrad.addColorStop(0, '#3a3934');
+        waterGrad.addColorStop(0.45, '#7c7970');
+        waterGrad.addColorStop(1, '#c5c1b5');
+        ctx.fillStyle = waterGrad;
+        ctx.fillRect(0, h * 0.56, w, h * 0.44);
+
+        // Water ripples & bright camera flash reflection
+        ctx.fillStyle = 'rgba(242, 239, 230, 0.55)';
+        ctx.beginPath();
+        ctx.ellipse(w * 0.62, h * 0.72, 95, 16, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.ellipse(w * 0.66, h * 0.84, 130, 22, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // 4. Small wooden expedition boat (center-right)
+        ctx.fillStyle = '#e5e1d5';
+        ctx.strokeStyle = '#33312c';
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(w * 0.43, h * 0.58);
+        ctx.quadraticCurveTo(w * 0.65, h * 0.55, w * 0.86, h * 0.58);
+        ctx.lineTo(w * 0.79, h * 0.71);
+        ctx.quadraticCurveTo(w * 0.63, h * 0.74, w * 0.48, h * 0.69);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // 5. Companion seated behind in boat
+        ctx.fillStyle = '#8b877d';
+        ctx.beginPath();
+        ctx.arc(w * 0.52, h * 0.31, 18, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#5c5a53';
+        ctx.fillRect(w * 0.46, h * 0.37, 68, 82);
+
+        // 6. District Chief Nit Siwarangkun (seated right in boat, cap, jacket & camera)
+        // Jacket & white inner shirt
+        ctx.fillStyle = '#7b786f';
+        ctx.beginPath();
+        ctx.roundRect(w * 0.56, h * 0.36, 135, 92, 16);
+        ctx.fill();
+        ctx.fillStyle = '#efece3';
+        ctx.beginPath();
+        ctx.moveTo(w * 0.64, h * 0.37);
+        ctx.lineTo(w * 0.70, h * 0.37);
+        ctx.lineTo(w * 0.68, h * 0.56);
+        ctx.lineTo(w * 0.65, h * 0.56);
+        ctx.closePath();
+        ctx.fill();
+        // Head & cap
+        ctx.fillStyle = '#b9b4a8';
+        ctx.beginPath();
+        ctx.arc(w * 0.69, h * 0.30, 21, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#53514b';
+        ctx.beginPath();
+        ctx.ellipse(w * 0.69, h * 0.24, 24, 10, 0, Math.PI, Math.PI * 2);
+        ctx.fill();
+        // Camera held in hands
+        ctx.fillStyle = '#242320';
+        ctx.fillRect(w * 0.64, h * 0.48, 36, 22);
+        ctx.beginPath();
+        ctx.arc(w * 0.68, h * 0.53, 8, 0, Math.PI * 2);
+        ctx.fillStyle = '#9b978c';
+        ctx.fill();
+        // Bright flash glare on boat rim
+        ctx.fillStyle = '#faf8f2';
+        ctx.beginPath();
+        ctx.arc(w * 0.77, h * 0.54, 14, 0, Math.PI * 2);
+        ctx.fill();
+
+        // 7. Young guide standing in water on the left holding the boat bow
+        // Torso & graphic t-shirt
+        ctx.fillStyle = '#6f6c64';
+        ctx.beginPath();
+        ctx.roundRect(w * 0.03, h * 0.25, 132, 145, 22);
+        ctx.fill();
+        // T-shirt graphic print highlight
+        ctx.fillStyle = '#dcd8cc';
+        ctx.beginPath();
+        ctx.roundRect(w * 0.06, h * 0.31, 86, 95, 10);
+        ctx.fill();
+        ctx.fillStyle = '#5d5b54';
+        ctx.font = 'bold italic 20px serif';
+        ctx.fillText('Expedition', w * 0.065, h * 0.48);
+        // Extended arm holding boat bow
+        ctx.strokeStyle = '#b4afa3';
+        ctx.lineWidth = 22;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.moveTo(w * 0.22, h * 0.36);
+        ctx.lineTo(w * 0.45, h * 0.58);
+        ctx.stroke();
+        // Head & hair
+        ctx.fillStyle = '#b5b0a4';
+        ctx.beginPath();
+        ctx.arc(w * 0.16, h * 0.15, 27, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#2c2b28';
+        ctx.beginPath();
+        ctx.arc(w * 0.16, h * 0.11, 27, Math.PI * 0.95, Math.PI * 2.05);
+        ctx.fill();
+
+        // 8. Authentic 1995 photographic grain overlay
+        const imgData = ctx.getImageData(0, 0, w, h);
+        const data = imgData.data;
+        for (let i = 0; i < data.length; i += 4) {
+          const grain = (Math.random() - 0.5) * 34;
+          data[i] = Math.min(255, Math.max(0, data[i] + grain));
+          data[i + 1] = Math.min(255, Math.max(0, data[i + 1] + grain));
+          data[i + 2] = Math.min(255, Math.max(0, data[i + 2] + grain));
+        }
+        ctx.putImageData(imgData, 0, 0);
+      }
+
+      function showFallbackCanvas() {
+        if (!authorImg || !authorCanvas) return;
+        authorImg.classList.add('hidden');
+        authorCanvas.classList.remove('hidden');
+        renderExpeditionFallbackCanvas(authorCanvas);
+      }
+
+      function showAuthorImage(srcUrl, isCustom = false) {
+        if (!authorImg || !authorCanvas) return;
+        authorCanvas.classList.add('hidden');
+        authorImg.classList.remove('hidden');
+        authorImg.src = srcUrl;
+        if (authorReset) {
+          authorReset.classList.toggle('hidden', !isCustom);
+        }
+      }
+
+      if (authorImg) {
+        authorImg.addEventListener('error', showFallbackCanvas);
+
+        // Load saved custom image from localStorage if available
+        try {
+          const savedDataUrl = localStorage.getItem(STORAGE_KEY_AUTHOR_IMG);
+          if (savedDataUrl) {
+            showAuthorImage(savedDataUrl, true);
+          }
+        } catch (err) {
+          // Ignore storage access errors in restricted frames
+        }
+      }
+
+      if (authorUpload) {
+        authorUpload.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            const dataUrl = ev.target.result;
+            showAuthorImage(dataUrl, true);
+            try {
+              localStorage.setItem(STORAGE_KEY_AUTHOR_IMG, dataUrl);
+            } catch (err) {
+              // Ignore quota/storage errors
+            }
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      if (authorReset) {
+        authorReset.addEventListener('click', () => {
+          try {
+            localStorage.removeItem(STORAGE_KEY_AUTHOR_IMG);
+          } catch (err) {
+            // Ignore storage errors
+          }
+          if (authorUpload) authorUpload.value = '';
+          showAuthorImage(DEFAULT_AUTHOR_SRC, false);
+        });
+      }
+
+      // -------------------------------------------------------------------
+      // 1. MOBILE MENU & NAVIGATION SCROLL SPY
+      // -------------------------------------------------------------------
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden', !isHidden);
+        iconClose.classList.toggle('hidden', isHidden);
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        });
+      });
+
+      const backToTopBtn = document.getElementById('back-to-top');
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 400) {
+          backToTopBtn.classList.remove('hidden');
+        } else {
+          backToTopBtn.classList.add('hidden');
+        }
+
+        let current = '';
+        sections.forEach(sec => {
+          const top = sec.offsetTop - 130;
+          if (window.scrollY >= top) current = sec.getAttribute('id');
+        });
+
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === `#${current}`) {
+            link.classList.add('active');
+          }
+        });
+      });
+
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // -------------------------------------------------------------------
+      // 2. INTERACTIVE MAP DATA & PIN RENDERING (22 LANDMARKS)
+      // -------------------------------------------------------------------
+      const mapLandmarks = [
+        { id: 'phetkasem', name: 'ไปถนนเพชรเกษม ๗๐๐ เมตร', zone: 'ทิศเหนือ', x: 175, y: 70, type: 'road', desc: 'เส้นทางเชื่อมต่อจากถนนเพชรเกษมเข้าสู่ถ้ำทะเลเขากอบ ระยะทางประมาณ ๗๐๐ เมตร (ห่างจากที่ว่าการอำเภอห้วยยอด ๖ กม. หรือ ๑๐ กม. ตามถนนเพชรเกษม)' },
+        { id: 'sumeru', name: 'ไปเขาพระสุเมรุ (เขาหัวแตก) ๑,๓๐๐ ม.', zone: 'ทิศตะวันออกเฉียงเหนือ', x: 640, y: 72, type: 'road', desc: 'เส้นทางมุ่งหน้าสู่ภูเขาเล็กที่อยู่ใกล้เขากอบที่สุด ห่างประมาณ ๑,๓๐๐ เมตร ในตำนานคือยอดเขากอบที่ถูกศรอัคคีของยักษ์หูแกงปาดกระเด็นไปตกกลางนา' },
+        { id: 'bridge1', name: 'สะพานวันเดียว ๑', zone: 'ทิศตะวันตกเฉียงเหนือ', x: 183, y: 153, type: 'bridge', desc: 'สะพานข้ามลำคลองรอบภูเขาบริเวณทางแยกด้านทิศตะวันตกเฉียงเหนือ ใกล้ศูนย์บริการนักท่องเที่ยว' },
+        { id: 'service', name: 'ศูนย์บริการนักท่องเที่ยว', zone: 'ทิศตะวันตก', x: 105, y: 235, type: 'service', desc: 'จุดต้อนรับและบริการข้อมูลแก่นักท่องเที่ยว ตั้งอยู่บริเวณที่ราบเชิงเขาฝั่งตะวันตก ใกล้ท่าเรือและสะพานวันเดียว ๑' },
+        { id: 'taphap', name: 'ถ้ำตะพาบน้ำ', zone: 'ทิศตะวันตกเฉียงเหนือ', x: 325, y: 220, type: 'cave', desc: 'โพรงถ้ำช่วงทางน้ำด้านทิศตะวันตกเฉียงเหนือ เป็นแหล่งที่อยู่อาศัยของตะพาบน้ำตามธรรมชาติ' },
+        { id: 'sawan', name: 'ถ้ำสวรรค์ (ถ้ำเขียน)', zone: 'ทิศตะวันออกเฉียงเหนือ', x: 422, y: 225, type: 'cave', desc: 'ถ้ำบริวารในเส้นทางสายน้ำช่วงเหนือ มีความงดงามของโถงถ้ำและลวดลายหินธรรมชาติ' },
+        { id: 'huawaen', name: 'ไปเขาหัวแหวน', zone: 'ทิศตะวันตก', x: 68, y: 535, type: 'road', desc: 'เส้นทางแยกออกจากถนนรอบภูเขาฝั่งตะวันตก มุ่งหน้าไปยังเขาหัวแหวน' },
+        { id: 'khonthan', name: 'ถ้ำคนธรรพ์', zone: 'ทิศตะวันตก', x: 315, y: 505, type: 'highlight', desc: 'หนึ่งในสองถ้ำใหญ่ที่ไม่มีน้ำไหลผ่าน (อยู่สูงกว่าระดับคลอง) มีหินงอกหินย้อยงดงามมาก พื้นถ้ำเป็นโคลน และบางช่วงที่ไม่มีลมพัดอากาศจะค่อนข้างร้อน' },
+        { id: 'bridge2', name: 'สะพานวันเดียว ๒', zone: 'ทิศตะวันตกเฉียงใต้', x: 159, y: 547, type: 'bridge', desc: 'สะพานข้ามคลองรอบภูเขาฝั่งตะวันตกเฉียงใต้ ใกล้บริเวณผานางคอยและหินตาหินยาย' },
+        { id: 'hintahinyai', name: 'หินตาหินยาย', zone: 'ทิศตะวันตกเฉียงใต้', x: 192, y: 605, type: 'rock', desc: 'โขดหินธรรมชาติรูปร่างแปลกตาบริเวณเชิงเขาด้านตะวันตกเฉียงใต้ ใกล้จุดชมผานางคอย' },
+        { id: 'leklai', name: 'รูเหล็กไหล', zone: 'ทิศตะวันตกเฉียงใต้', x: 228, y: 628, type: 'sacred', desc: 'โพรงหินลึกลับตามความเชื่อของคนโบราณว่าเป็นแหล่งซ่อนเร้นของเหล็กไหลและสมบัติพญานาคราช' },
+        { id: 'phanangkoi', name: 'ผานางคอย', zone: 'ทิศใต้', x: 268, y: 632, type: 'cliff', desc: 'หน้าผาสูงชันตั้งฉากกับพื้นดินทางทิศใต้ ความยาวหน้าผาประมาณ ๓๐๐ เมตร สูง ๒๐๐ เมตร ตามตำนานเป็นจุดที่นางศรีขันวิ่งหนีศรยักษ์มารอคอยพญากอบ' },
+        { id: 'thamphet', name: 'ถ้ำเพชร', zone: 'ตอนกลาง-ใต้', x: 428, y: 522, type: 'cave', desc: 'ถ้ำบริวารช่วงกลางค่อนไปทางใต้ มีผนังและหินย้อยส่องประกายระยิบระยับเมื่อต้องแสงไฟฉาย' },
+        { id: 'thamploi', name: 'ถ้ำพลอย', zone: 'ตอนกลาง-ใต้', x: 448, y: 548, type: 'cave', desc: 'ถ้ำบริวารที่ตั้งอยู่ใกล้กับถ้ำเพชรและถ้ำแป้ง ในตำนานเล่าว่าพญากอบปูลาดพลอยเพชรไว้ถึงเจ็ดสิบไห' },
+        { id: 'thampaeng', name: 'ถ้ำแป้ง', zone: 'ตอนกลาง-ใต้', x: 468, y: 575, type: 'cave', desc: 'ถ้ำบริวารช่วงตอนใต้ของภูเขา มีตะกอนหินปูนละเอียดสีขาวคล้ายแป้ง' },
+        { id: 'kungkang', name: 'ถ้ำกุ้งกั้ง', zone: 'ทิศใต้', x: 562, y: 682, type: 'water-only', desc: 'ช่องทางน้ำเข้าออกด้านทิศใต้เพียงช่องเดียวที่น้ำไหลเข้าได้แต่ล่องเรือไม่ได้ เนื่องจากภายในมีลักษณะคล้ายแก่งหินขวางทางน้ำ' },
+        { id: 'thampra', name: 'ถ้ำพระ', zone: 'ทิศตะวันออก', x: 525, y: 315, type: 'outer-cave', desc: 'ถ้ำศักดิ์สิทธิ์ที่ตั้งอยู่ริมภูเขาด้านทิศตะวันออก (อยู่นอกระบบถ้ำทะเล)' },
+        { id: 'khangkhao', name: 'ถ้ำค้างคาว', zone: 'ทิศตะวันออก', x: 558, y: 382, type: 'outer-cave', desc: 'ถ้ำขนาดใหญ่ด้านทิศตะวันออก (อยู่นอกถ้ำทะเล) เป็นแหล่งอาศัยของค้างคาวนับล้าน ๆ ตัว' },
+        { id: 'wangthuna', name: 'ถ้ำวังตูหนา', zone: 'ทิศตะวันออก', x: 512, y: 405, type: 'cave', desc: 'แหล่งอาศัยขนาดใหญ่ของ "ปลาตูหนา" (ปลาสะแงะ/ปลาไหลหู) อันเป็นที่มาของชื่อภาษาอังกฤษ WANGTHUNA SEA CAVE' },
+        { id: 'thamkhon', name: 'ถ้ำโคลน', zone: 'ทิศตะวันออก', x: 595, y: 425, type: 'cave', desc: 'ช่องทางเข้าฝั่งตะวันออกที่พื้นถ้ำอุดมไปด้วยโคลนธรรมชาติ' },
+        { id: 'guanyin', name: 'เจ้าแม่กวนอิม', zone: 'ทิศตะวันออก', x: 625, y: 478, type: 'sacred', desc: 'จุดสักการะสิ่งศักดิ์สิทธิ์คู่กับ "ทวดเขากอบ" บริเวณปากถ้ำฝั่งตะวันออก นักท่องเที่ยวควรสักการะด้วยความสำรวมก่อนเข้าถ้ำ' },
+        { id: 'thongphrarong', name: 'ถ้ำท้องพระโรง (ถ้ำบาดาล)', zone: 'ทิศตะวันออกเฉียงใต้', x: 495, y: 515, type: 'highlight', desc: 'โถงถ้ำขนาดใหญ่และงดงามที่สุดแห่งหนึ่งในส่วนที่ไม่มีน้ำไหลผ่าน มีหินงอกหินย้อยตระการตาราวกับท้องพระโรงเมืองบาดาลของพญานาคราช' }
+      ];
+
+      const pinsLayer = document.getElementById('map-pins-layer');
+      const pillsContainer = document.getElementById('landmark-pills');
+      const lmTitle = document.getElementById('lm-title');
+      const lmZone = document.getElementById('lm-zone');
+      const lmDesc = document.getElementById('lm-desc');
+
+      function selectLandmark(lm) {
+        lmTitle.textContent = lm.name;
+        lmZone.textContent = lm.zone;
+        lmDesc.textContent = lm.desc;
+
+        document.querySelectorAll('.map-pin-group').forEach(g => {
+          const isMatch = g.dataset.id === lm.id;
+          g.querySelector('.pin-core').setAttribute('r', isMatch ? '9' : '6');
+          g.querySelector('.pin-core').setAttribute('fill', isMatch ? '#E5B96B' : (lm.type === 'highlight' ? '#C6923A' : '#122C26'));
+        });
+
+        document.querySelectorAll('.lm-pill').forEach(btn => {
+          const isMatch = btn.dataset.id === lm.id;
+          btn.classList.toggle('bg-emeraldDeep', isMatch);
+          btn.classList.toggle('text-ancientGoldLight', isMatch);
+          btn.classList.toggle('bg-white', !isMatch);
+          btn.classList.toggle('text-emeraldDeep', !isMatch);
+        });
+      }
+
+      mapLandmarks.forEach((lm, idx) => {
+        // Create SVG Pin
+        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        g.setAttribute('class', 'map-pin-group cursor-pointer');
+        g.dataset.id = lm.id;
+
+        const halo = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        halo.setAttribute('cx', lm.x);
+        halo.setAttribute('cy', lm.y);
+        halo.setAttribute('r', '11');
+        halo.setAttribute('fill', lm.type === 'highlight' ? 'rgba(198,146,58,0.35)' : 'rgba(40,122,115,0.28)');
+        halo.setAttribute('class', 'map-pin-pulse');
+
+        const core = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        core.setAttribute('cx', lm.x);
+        core.setAttribute('cy', lm.y);
+        core.setAttribute('r', '6');
+        core.setAttribute('fill', lm.type === 'highlight' ? '#C6923A' : '#122C26');
+        core.setAttribute('stroke', '#FAF7F0');
+        core.setAttribute('stroke-width', '2');
+        core.setAttribute('class', 'pin-core transition-all');
+
+        const num = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        num.setAttribute('x', lm.x);
+        num.setAttribute('y', lm.y - 10);
+        num.setAttribute('text-anchor', 'middle');
+        num.setAttribute('font-family', 'Prompt, sans-serif');
+        num.setAttribute('font-size', '10');
+        num.setAttribute('font-weight', 'bold');
+        num.setAttribute('fill', '#122C26');
+        num.textContent = idx + 1;
+
+        g.appendChild(halo);
+        g.appendChild(core);
+        g.appendChild(num);
+        g.addEventListener('click', () => selectLandmark(lm));
+        pinsLayer.appendChild(g);
+
+        // Create Selector Pill
+        const pill = document.createElement('button');
+        pill.dataset.id = lm.id;
+        pill.className = 'lm-pill px-2.5 py-1 rounded-lg bg-white text-emeraldDeep border border-emeraldDeep/15 text-xs font-heading hover:border-ancientGold transition text-left';
+        pill.textContent = `${idx + 1}. ${lm.name}`;
+        pill.addEventListener('click', () => selectLandmark(lm));
+        pillsContainer.appendChild(pill);
+      });
+
+      // Toggle Distances & Reset
+      const distLabels = document.getElementById('map-distance-labels');
+      document.getElementById('toggle-distances').addEventListener('click', () => {
+        distLabels.classList.toggle('hidden');
+      });
+
+      document.getElementById('reset-map-selection').addEventListener('click', () => {
+        lmTitle.textContent = 'เลือกจุดบนแผนที่เพื่อสำรวจ';
+        lmZone.textContent = 'ภาพรวม';
+        lmDesc.textContent = 'แผนที่ฉบับนี้บันทึกเส้นทางสายน้ำใต้ภูเขาเขากอบความยาวรวมประมาณ ๔ กิโลเมตร แสดงตำแหน่งถ้ำบริวาร สะพานวันเดียว จุดชมหินงอกหินย้อย และทางเข้าออกทั้ง ๗ ช่องทาง แตะหรือคลิกที่หมุดสีทอง/สีเขียวมรกตบนแผนที่เพื่ออ่านรายละเอียดแต่ละจุด';
+        document.querySelectorAll('.lm-pill').forEach(btn => {
+          btn.classList.remove('bg-emeraldDeep', 'text-ancientGoldLight');
+          btn.classList.add('bg-white', 'text-emeraldDeep');
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // 3. 17 WILDLIFE SPECIES DATA & SEARCH
+      // -------------------------------------------------------------------
+      const wildlifeList = [
+        { num: '๑', name: 'ค้างคาว', note: 'มีมากนับล้าน ๆ ตัว อาศัยอยู่ในถ้ำค้างคาวและโพรงถ้ำ' },
+        { num: '๒', name: 'นกนางแอ่น', note: 'ทำรังตามเพดานถ้ำสูง บินโฉบเล่นลมเหนือภูเขา' },
+        { num: '๓', name: 'นกกาเขา (อีกาภูเขา)', note: 'นกประจำถิ่นอาศัยตามหน้าผาและยอดเขาหินปูน' },
+        { num: '๔', name: 'ไก่ป่า', note: 'หากินตามกอไผ่และชายป่าเชิงเขาเขากอบ' },
+        { num: '๕', name: 'นกกินปลา', note: 'คอยจิกจับปลาตามริมลำคลองรอบภูเขา' },
+        { num: '๖', name: 'ลิง, ค่าง', note: 'อาศัยตามหน้าผาและเรือนยอดไม้บนเขากอบ' },
+        { num: '๗', name: 'กระรอก, กะแต', note: 'ไต่ตามเถาวัลย์บันไดลิงและต้นไม้รอบภูเขา' },
+        { num: '๘', name: 'ตัวนิ่ม หรือลิ่น', note: 'สัตว์ป่าหายากอาศัยตามโขดหินและโพรงดินเชิงเขา' },
+        { num: '๙', name: 'ตะกวด', note: 'พบได้ตามริมลำคลองและโขดหินริมน้ำ' },
+        { num: '๑๐', name: 'งูเผือก หรืองูเจ้า', note: 'ไม่มีพิษ ไม่เคยทำร้ายผู้ใด ชาวบ้านเชื่อว่าเป็นบริวารพญานาค' },
+        { num: '๑๑', name: 'ตะพาบน้ำ', note: 'อาศัยในลำคลองและบริเวณถ้ำตะพาบน้ำ' },
+        { num: '๑๒', name: 'ปลาตูหนา', note: 'หรือปลาสะแงะ/ปลาไหลหู อาศัยมากในถ้ำวังตูหนา' },
+        { num: '๑๓', name: 'ปลาไหล', note: 'อาศัยตามพื้นโคลนและแอ่งน้ำภายในถ้ำ' },
+        { num: '๑๔', name: 'ปลาเนื้ออ่อน', note: 'ปลาน้ำจืดในลำคลองใสเย็นใต้ภูเขา' },
+        { num: '๑๕', name: 'กุ้ง', note: 'กุ้งน้ำจืดอาศัยตามซอกหินและสายน้ำไหล' },
+        { num: '๑๖', name: 'ปลาน้ำจืดอื่น ๆ', note: 'เช่น ปลาช่อน ปลาดุก ปลาหมอ' },
+        { num: '๑๗', name: 'หอยน้ำจืด', note: 'เช่น หอยกาบ หอยโข่ง หอยขม ตามหาดทรายและพื้นโคลน' }
+      ];
+
+      const wildlifeGrid = document.getElementById('wildlife-grid');
+      const wildlifeSearch = document.getElementById('wildlife-search');
+
+      function renderWildlife(filterText = '') {
+        wildlifeGrid.innerHTML = '';
+        const query = filterText.trim().toLowerCase();
+        const filtered = wildlifeList.filter(item =>
+          item.name.toLowerCase().includes(query) || item.note.toLowerCase().includes(query)
+        );
+
+        if (filtered.length === 0) {
+          wildlifeGrid.innerHTML = `<div class="col-span-full text-center py-8 text-emeraldDeep/60">ไม่พบข้อมูลสัตว์ที่ค้นหา</div>`;
+          return;
+        }
+
+        filtered.forEach(item => {
+          const isSacredSnake = item.num === '๑๐' || item.num === '๑๒';
+          const card = document.createElement('div');
+          card.className = `p-4 rounded-2xl border transition ${isSacredSnake ? 'bg-amber-50/80 border-ancientGold/60' : 'bg-limestone border-emeraldDeep/10 hover:border-seaTeal/40'}`;
+          card.innerHTML = `
+            <div class="flex items-center gap-2.5 mb-1.5">
+              <span class="w-7 h-7 rounded-lg ${isSacredSnake ? 'bg-ancientGold text-emeraldDeep' : 'bg-emeraldDeep text-ancientGoldLight'} font-heading font-bold text-xs flex items-center justify-center shrink-0">${item.num}</span>
+              <h4 class="font-heading font-bold text-base text-emeraldDeep">${item.name}</h4>
+            </div>
+            <p class="text-xs sm:text-sm text-emeraldDeep/80 leading-relaxed">${item.note}</p>
+          `;
+          wildlifeGrid.appendChild(card);
+        });
+      }
+
+      renderWildlife();
+      wildlifeSearch.addEventListener('input', (e) => renderWildlife(e.target.value));
+
+      // -------------------------------------------------------------------
+      // 4. ARCHIVAL PHOTO GALLERY (ALL 36 SUB-PHOTOS FROM PAGES 9-10 & 13-23)
+      // -------------------------------------------------------------------
+      const archivalPhotos = [
+        // Page 9
+        { page: 'หน้า ๙ (ภาพบน)', date: "'95 1 12", category: 'speleothem', scene: 'officer-pillar', title: 'สำรวจเสาหินงอกสีขาวขนาดใหญ่', caption: 'คณะผู้สำรวจภายในโถงถ้ำ ชายสวมเสื้อเชิ้ตสีขาว (นายอำเภอห้วยยอด) กำลังชี้มืออธิบายลักษณะถ้ำ โดยมีผู้ร่วมคณะยืนอยู่ข้างเสาหินงอกสีขาวขนาดใหญ่' },
+        { page: 'หน้า ๙ (ภาพล่าง)', date: "'95 1 12", category: 'cave-boat', scene: 'cavern-stream', title: 'ลำน้ำใต้ภูเขาและแนวหินย้อย', caption: 'บรรยากาศภายในโถงถ้ำที่มีลำน้ำไหลผ่านและแนวหินย้อยเรียงรายตามเพดานถ้ำ' },
+        // Page 10
+        { page: 'หน้า ๑๐ (ภาพบน)', date: "'95 1 12", category: 'cave-boat', scene: 'wading-shin', title: 'เดินลุยน้ำสำรวจระดับหน้าแข้ง', caption: 'ผู้สำรวจยืนลุยน้ำภายในโถงถ้ำ ระดับน้ำใสเย็นลึกประมาณหน้าแข้ง' },
+        { page: 'หน้า ๑๐ (ภาพล่าง)', date: "'95 1 12", category: 'cave-boat', scene: 'dark-light-shaft', title: 'ความมืดสนิทและช่องแสงลอดปากถ้ำ', caption: 'ทิวทัศน์โถงถ้ำและผิวน้ำที่มืดสนิท ("มืดเหมือนเข้าถ้ำ") มีช่องแสงสว่างส่องลอดเข้ามาเพียงเล็กน้อยทางด้านขวา' },
+        // Page 13
+        { page: 'หน้า ๑๓ (ภาพบน)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'mountain-panorama', title: 'ทิวทัศน์มุมกว้างภูเขาหินปูนเขากอบ', caption: 'ทิวทัศน์มุมกว้างของภูเขาหินปูน "เขากอบ" เห็นแนวหน้าผาสูงชัน (ผานางคอย) และป่าไม้เชิงเขา' },
+        { page: 'หน้า ๑๓ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'team-mouth', title: 'คณะผู้สำรวจปรึกษาหารือหน้าปากถ้ำ', caption: 'คณะผู้สำรวจ ๔ คน ยืนพูดคุยปรึกษาวางแผนสำรวจบริเวณปากถ้ำริมลำคลอง' },
+        // Page 14
+        { page: 'หน้า ๑๔ (ภาพบน)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'foothill-flora', title: 'โขดหินและพรรณไม้บริเวณเชิงเขา', caption: 'สภาพโขดหินปูนและพรรณไม้ธรรมชาติบริเวณเชิงเขา (ต้นเตยทะเล/ปรง)' },
+        { page: 'หน้า ๑๔ (ภาพกลาง)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'group-entrance', title: 'ภาพหมู่คณะสำรวจหน้าปากถ้ำ', caption: 'คณะผู้สำรวจ ๓–๔ คน ยืนถ่ายภาพหมู่เป็นที่ระลึกบริเวณหน้าปากถ้ำ' },
+        { page: 'หน้า ๑๔ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'rubber-plantation', title: 'ลานเชิงเขาและแนวสวนยางพารา', caption: 'บริเวณลานเชิงเขาด้านหน้าถ้ำ มองเห็นแนวสวนยางพาราที่โอบล้อมภูเขาอยู่ด้านหลัง' },
+        // Page 15
+        { page: 'หน้า ๑๕ (ภาพบน)', date: "'95 1 15", category: 'exterior-summit', scene: 'climb-rocks', title: 'โขดหินและพรรณไม้ทางขึ้นเขากอบ', caption: 'โขดหินและพรรณไม้ตามธรรมชาติบริเวณเส้นทางเดินขึ้นสำรวจยอดเขากอบ' },
+        { page: 'หน้า ๑๕ (ภาพกลาง)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'thatched-pavilion', title: 'เพิงพักไม้หลังคามุงจากเชิงเขา', caption: 'เพิงพัก/ศาลาไม้หลังคามุงจากสร้างอยู่บริเวณเชิงเขาท่ามกลางธรรมชาติและป่าไม้' },
+        { page: 'หน้า ๑๕ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'shrine-entrance', title: 'ศาลสักการะสิ่งศักดิ์สิทธิ์หน้าปากถ้ำ', caption: 'บริเวณหน้าปากถ้ำ มีศาลพระภูมิ/ที่สักการะสิ่งศักดิ์สิทธิ์ (ทวดเขากอบ) ตั้งอยู่ด้านหน้า' },
+        // Page 16
+        { page: 'หน้า ๑๖ (ภาพบน)', date: 'พ.ศ. ๒๕๓๘', category: 'cave-boat', scene: 'wading-deep', title: 'เดินลุยน้ำลึกเข้าสู่โพรงถ้ำ', caption: 'ผู้สำรวจกำลังเดินลุยน้ำลึกประมาณเข่าถึงต้นขาเข้าไปในโพรงถ้ำที่มืดสลัว' },
+        { page: 'หน้า ๑๖ (ภาพกลาง)', date: 'พ.ศ. ๒๕๓๘', category: 'cave-boat', scene: 'line-wading', title: 'คณะสำรวจเดินเรียงแถวลุยน้ำ', caption: 'คณะสำรวจเดินเรียงแถวตามกันลุยน้ำลึกเข้าไปสำรวจโถงถ้ำภายใน' },
+        { page: 'หน้า ๑๖ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'cave-boat', scene: 'mud-closeup', title: 'การเดินย่ำโคลนและลุยน้ำในถ้ำ', caption: 'ภาพระยะใกล้แสดงสภาพพื้นถ้ำที่เป็นโคลนปนทรายและการเดินลุยน้ำของคณะสำรวจ' },
+        // Page 17
+        { page: 'หน้า ๑๗ (ภาพบน)', date: 'พ.ศ. ๒๕๓๘', category: 'cave-boat', scene: 'flashlight-waist', title: 'ส่องไฟฉายสำรวจผนังหินปูน', caption: 'ผู้สำรวจสวมหมวกและเสื้อคลุม ถือไฟฉายยืนอยู่ในน้ำระดับเอวข้างผนังหินปูนขนาดใหญ่' },
+        { page: 'หน้า ๑๗ (ภาพกลาง)', date: 'พ.ศ. ๒๕๓๘', category: 'cave-boat', scene: 'flat-boat', title: 'ล่องเรือท้องแบนขนาดเล็กในถ้ำ', caption: 'คณะสำรวจนั่งเรือท้องแบนขนาดเล็กล่องไปตามลำน้ำในถ้ำ โดยมีผู้นำทางยืนลุยน้ำประคองข้างเรือ' },
+        { page: 'หน้า ๑๗ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'cave-boat', scene: 'long-rowboat', title: 'คณะสำรวจนั่งเรือพายลำยาว', caption: 'คณะสำรวจนั่งรวมกันในเรือพายลำยาวล่องสำรวจโถงถ้ำใต้ภูเขา' },
+        // Page 18
+        { page: 'หน้า ๑๘ (ภาพบน)', date: "'95 1 12", category: 'cave-boat', scene: 'low-ceiling-wide', title: 'โถงถ้ำกว้างเพดานต่ำเหนือผิวน้ำ', caption: 'ลักษณะโถงถ้ำกว้างที่มีเพดานหินปูนลาดต่ำเหนือผิวน้ำ' },
+        { page: 'หน้า ๑๘ (ภาพกลาง)', date: "'95 1 12", category: 'speleothem', scene: 'wall-stalactites', title: 'สำรวจแนวหินย้อยริมผนังถ้ำ', caption: 'ผู้สำรวจยืนลุยน้ำระดับหน้าแข้งสำรวจแนวหินย้อยที่ก่อตัวตามริมผนังถ้ำ' },
+        { page: 'หน้า ๑๘ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'speleothem', scene: 'water-level-stalactites', title: 'หินย้อยต่ำเกือบชิดผิวน้ำ', caption: 'ลักษณะหินย้อยและเพดานถ้ำที่ย้อยต่ำลงมาเกือบชิดผิวน้ำในลำคลองใต้ภูเขา' },
+        // Page 19
+        { page: 'หน้า ๑๙ (ภาพบน)', date: "'95 1 12", category: 'cave-boat', scene: 'ducking-boat', title: 'ก้มตัวหมอบหลบเพดานถ้ำต่ำ (ลอดท้องมังกร)', caption: 'คณะสำรวจนั่งเรือลอดผ่านช่วงที่เพดานถ้ำต่ำมาก ทุกคนต้องก้มตัวหมอบหลบหินย้อย โดยมีเจ้าหน้าที่ยืนประคองและดันเพดานถ้ำ' },
+        { page: 'หน้า ๑๙ (ภาพกลาง)', date: 'พ.ศ. ๒๕๓๘', category: 'cave-boat', scene: 'boat-closeup', title: 'ภาพระยะใกล้ขณะนั่งเรือในความมืด', caption: 'ภาพระยะใกล้ของคณะผู้สำรวจขณะนั่งอยู่ในเรือท่ามกลางความมืดมิดภายในถ้ำ' },
+        { page: 'หน้า ๑๙ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'cave-boat', scene: 'boat-row', title: 'นั่งเรียงแถวในเรือพายสำรวจ', caption: 'คณะผู้สำรวจนั่งเรียงแถวในเรือพายระหว่างการเดินทางสำรวจเส้นทางสายน้ำใต้ภูเขา' },
+        // Page 20
+        { page: 'หน้า ๒๐ (ภาพบน)', date: "'95 1 12", category: 'speleothem', scene: 'officer-pillar', title: 'อธิบายความงามหินงอกหินย้อย', caption: 'นายอำเภอห้วยยอด (เสื้อเชิ้ตขาว) ชี้มืออธิบายลักษณะหินงอกหินย้อยข้างเสาหินสีขาว' },
+        { page: 'หน้า ๒๐ (ภาพกลาง)', date: "'95 1 12", category: 'speleothem', scene: 'crawling-rock', title: 'ก้มตัวมุดลอดซอกหินย้อยต่ำ', caption: 'คณะสำรวจก้มตัวเดินมุดลอดซอกหินย้อยที่ย้อยต่ำลงมาเกือบติดพื้นถ้ำ' },
+        { page: 'หน้า ๒๐ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'speleothem', scene: 'looking-up-giant', title: 'ส่องไฟฉายชมหินย้อยขนาดใหญ่', caption: 'ผู้สำรวจถือไฟฉายแหงนหน้ามองหินย้อยขนาดมหึมาที่ห้อยลงมาจากเพดานถ้ำสูง' },
+        // Page 21
+        { page: 'หน้า ๒๑ (บนซ้าย)', date: 'พ.ศ. ๒๕๓๘', category: 'speleothem', scene: 'pagoda-stalagmite', title: 'หินงอกสีขาวทรงคล้ายยอดเจดีย์', caption: 'หินงอกขนาดใหญ่สีขาวบริสุทธิ์ ก่อตัวเป็นชั้นคล้ายยอดเจดีย์ภายในโถงถ้ำ' },
+        { page: 'หน้า ๒๑ (บนขวา)', date: 'พ.ศ. ๒๕๓๘', category: 'speleothem', scene: 'spire-pillar', title: 'เสาหินงอกทรงสูงเรียวปลายแหลม', caption: 'เสาหิน/หินงอกทรงสูงเรียวปลายแหลมตั้งตระหง่านอย่างงดงามภายในโถงถ้ำ' },
+        { page: 'หน้า ๒๑ (ล่างขวา)', date: "'95 1 8", category: 'speleothem', scene: 'touching-pillar', title: 'เปรียบเทียบสัดส่วนเสาหินงอกขนาดใหญ่', caption: 'ผู้สำรวจยืนเอามือแตะเสาหินงอกขนาดใหญ่เพื่อเปรียบเทียบความสูงใหญ่ของประติมากรรมธรรมชาติ' },
+        // Page 22
+        { page: 'หน้า ๒๒ (ภาพบน)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'bamboo-climb', title: 'บุกเบิกเส้นทางขึ้นยอดเขากอบ', caption: 'คณะสำรวจกำลังปีนป่ายแหวกกอไผ่และป่าไม้หนาทึบเพื่อบุกเบิกเส้นทางขึ้นสู่ยอดเขากอบ' },
+        { page: 'หน้า ๒๒ (ภาพกลาง)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'reading-map', title: 'ก้มดูแผนที่และจดบันทึกบนภูเขา', caption: 'คณะสำรวจก้มดูแผนที่และจดบันทึกข้อมูลภูมิประเทศระหว่างการสำรวจบนภูเขา' },
+        { page: 'หน้า ๒๒ (ภาพล่าง)', date: "'95 1 15", category: 'exterior-summit', scene: 'summit-pointing', title: 'ชี้ชมสภาพป่าและทิวทัศน์บนยอดเขา', caption: 'ผู้สำรวจชี้มือดูสภาพป่าไม้และทิวทัศน์มุมสูงบนยอดเขาเขากอบ' },
+        // Page 23
+        { page: 'หน้า ๒๓ (ภาพบน)', date: "'95 1 15", category: 'exterior-summit', scene: 'summit-horizon', title: 'ทิวทัศน์แนวทิวเขาไกลจากยอดเขากอบ', caption: 'ทิวทัศน์มองจากบนยอดเขากอบ เห็นกิ่งไม้แห้งและแนวทิวเขาไกลออกไปสุดสายตา' },
+        { page: 'หน้า ๒๓ (ภาพกลาง)', date: "'95 1 15", category: 'exterior-summit', scene: 'cliff-edge-trees', title: 'แนวต้นไม้และขอบหน้าผาสูงชัน', caption: 'แนวต้นไม้และขอบหน้าผาสูงชันระดับความสูงประมาณ ๒๐๐ เมตรบนยอดเขากอบ' },
+        { page: 'หน้า ๒๓ (ภาพล่าง)', date: 'พ.ศ. ๒๕๓๘', category: 'exterior-summit', scene: 'valley-below', title: 'ยอดเขาหินปูนและแนวป่าไม้เบื้องล่าง', caption: 'ยอดเขาหินปูนและแนวป่าไม้เบื้องล่างเมื่อมองจากจุดชมวิวบนยอดเขาสูงสุด' }
+      ];
+
+      // Generator for Authentic Monochrome Vintage Film SVG Scenes
+      function createFilmSceneSVG(sceneType, dateStr) {
+        let artwork = '';
+        switch (sceneType) {
+          case 'officer-pillar':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#1C1C1A"/>
+              <path d="M85,0 L98,200 H68 L74,0 Z" fill="#E8E5DC"/>
+              <circle cx="185" cy="72" r="14" fill="#D8D4C8"/>
+              <path d="M162,90 Q185,86 208,90 L238,82 L242,88 L210,104 L205,155 H165 Z" fill="#F2EFE6"/>
+              <circle cx="132" cy="86" r="11" fill="#B5B0A4"/>
+              <path d="M118,100 H146 L148,155 H116 Z" fill="#4A4945"/>
+            `;
+            break;
+          case 'cavern-stream':
+          case 'low-ceiling-wide':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#181816"/>
+              <path d="M0,0 H320 V68 Q260,92 210,64 Q150,98 95,66 Q45,88 0,62 Z" fill="#9E9A8E"/>
+              <rect x="0" y="128" width="320" height="72" fill="#2E2E2B"/>
+              <path d="M30,148 Q160,140 290,152 M60,170 Q180,164 275,174" stroke="#7D7A70" stroke-width="2" fill="none"/>
+            `;
+            break;
+          case 'wading-shin':
+          case 'wading-deep':
+          case 'line-wading':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#222220"/>
+              <path d="M0,0 H320 V45 Q240,65 160,42 Q80,68 0,48 Z" fill="#6E6B62"/>
+              <circle cx="160" cy="68" r="13" fill="#B8B4A8"/>
+              <path d="M138,84 H182 L188,125 H132 Z" fill="#ECE9DF"/>
+              <rect x="144" y="125" width="12" height="36" fill="#D4D0C4"/>
+              <rect x="164" y="125" width="12" height="36" fill="#D4D0C4"/>
+              <rect x="0" y="152" width="320" height="48" fill="#363633"/>
+              <ellipse cx="160" cy="162" rx="45" ry="6" stroke="#9C988C" fill="none"/>
+            `;
+            break;
+          case 'dark-light-shaft':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#111110"/>
+              <polygon points="265,65 320,52 320,115 255,98" fill="#EAE7DD"/>
+              <path d="M0,135 Q160,125 320,138 V200 H0 Z" fill="#262624"/>
+              <ellipse cx="285" cy="148" rx="35" ry="10" fill="#7D7A70" opacity="0.6"/>
+            `;
+            break;
+          case 'mountain-panorama':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#DCD8CE"/>
+              <path d="M25,165 L95,55 L155,32 L225,52 L295,165 Z" fill="#4A4945"/>
+              <path d="M115,48 L155,32 L195,52 L185,115 L125,115 Z" fill="#9E9A8E"/>
+              <path d="M0,155 Q160,145 320,158 V200 H0 Z" fill="#2C2C29"/>
+            `;
+            break;
+          case 'team-mouth':
+          case 'group-entrance':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#2A2A27"/>
+              <path d="M0,0 H320 V40 Q160,70 0,35 Z" fill="#78746A"/>
+              <g fill="#E6E2D8">
+                <circle cx="85" cy="82" r="10"/><rect x="73" y="94" width="24" height="42" rx="4"/>
+                <circle cx="135" cy="80" r="10"/><rect x="123" y="92" width="24" height="45" rx="4"/>
+                <circle cx="188" cy="83" r="10"/><rect x="176" y="95" width="24" height="42" rx="4"/>
+                <circle cx="238" cy="85" r="10"/><rect x="226" y="97" width="24" height="40" rx="4"/>
+              </g>
+              <rect x="0" y="162" width="320" height="38" fill="#B5B1A6"/>
+            `;
+            break;
+          case 'foothill-flora':
+          case 'climb-rocks':
+          case 'bamboo-climb':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#C8C4B8"/>
+              <ellipse cx="220" cy="115" rx="52" ry="38" fill="#E6E3DA" stroke="#5A5852" stroke-width="2"/>
+              <path d="M185,65 L155,35 M185,65 L185,25 M185,65 L215,35 M185,65 L150,65 M185,65 L220,65" stroke="#2D2D2A" stroke-width="3"/>
+              <path d="M0,145 Q160,130 320,150 V200 H0 Z" fill="#3B3B37"/>
+            `;
+            break;
+          case 'thatched-pavilion':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#8C897E"/>
+              <polygon points="110,115 245,82 285,118 145,132" fill="#E2DFD5" stroke="#2B2B28" stroke-width="2"/>
+              <line x1="155" y1="128" x2="155" y2="175" stroke="#2B2B28" stroke-width="4"/>
+              <line x1="215" y1="120" x2="215" y2="175" stroke="#2B2B28" stroke-width="4"/>
+              <line x1="268" y1="118" x2="268" y2="175" stroke="#2B2B28" stroke-width="4"/>
+              <rect x="0" y="170" width="320" height="30" fill="#DCD8CE"/>
+            `;
+            break;
+          case 'shrine-entrance':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#2E2E2B"/>
+              <path d="M180,145 Q175,95 205,72 Q225,98 220,145 Z" fill="#D6D2C6"/>
+              <rect x="122" y="142" width="16" height="14" fill="#EAE7DD"/>
+              <polygon points="118,142 130,132 142,142" fill="#EAE7DD"/>
+              <line x1="130" y1="156" x2="130" y2="188" stroke="#EAE7DD" stroke-width="3"/>
+            `;
+            break;
+          case 'rubber-plantation':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#DEDAD0"/>
+              <g stroke="#4A4945" stroke-width="4">
+                <line x1="45" y1="30" x2="45" y2="145"/><line x1="95" y1="25" x2="95" y2="145"/>
+                <line x1="155" y1="30" x2="155" y2="145"/><line x1="215" y1="25" x2="215" y2="145"/>
+                <line x1="275" y1="30" x2="275" y2="145"/>
+              </g>
+              <path d="M0,45 Q160,20 320,45 V85 Q160,70 0,85 Z" fill="#63615A" opacity="0.7"/>
+              <rect x="0" y="145" width="320" height="55" fill="#C4C0B4"/>
+            `;
+            break;
+          case 'mud-closeup':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#52504A"/>
+              <path d="M75,30 H125 L118,155 H82 Z" fill="#E8E4DA"/>
+              <path d="M145,30 H195 L188,155 H152 Z" fill="#CFCBC0"/>
+              <path d="M0,150 Q160,142 320,154 V200 H0 Z" fill="#8A867B"/>
+            `;
+            break;
+          case 'flashlight-waist':
+          case 'looking-up-giant':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#1F1F1D"/>
+              <path d="M75,0 H145 L135,120 Q110,145 85,115 Z" fill="#BDB9AD"/>
+              <circle cx="195" cy="78" r="12" fill="#D8D4C8"/>
+              <rect x="178" y="92" width="34" height="46" rx="5" fill="#8C897E"/>
+              <polygon points="175,112 135,105 135,118" fill="#FFFDF5"/>
+              <rect x="0" y="138" width="320" height="62" fill="#30302D"/>
+            `;
+            break;
+          case 'flat-boat':
+          case 'long-rowboat':
+          case 'boat-closeup':
+          case 'boat-row':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#1D1D1B"/>
+              <g fill="#DCD8CE">
+                <circle cx="110" cy="95" r="9"/><rect x="100" y="105" width="20" height="22"/>
+                <circle cx="155" cy="92" r="9"/><rect x="145" y="102" width="20" height="25"/>
+                <circle cx="200" cy="95" r="9"/><rect x="190" y="105" width="20" height="22"/>
+              </g>
+              <polygon points="45,125 275,125 255,152 65,152" fill="#9E9A8E" stroke="#EAE7DD" stroke-width="1.5"/>
+              <rect x="0" y="148" width="320" height="52" fill="#2E2E2B"/>
+            `;
+            break;
+          case 'ducking-boat':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#1B1B19"/>
+              <path d="M0,0 H320 V68 Q220,86 140,72 Q60,88 0,68 Z" fill="#CFCBC0"/>
+              <circle cx="48" cy="88" r="11" fill="#E6E2D8"/>
+              <path d="M35,102 H62 L65,155 H32 Z" fill="#42413D"/>
+              <path d="M58,98 L68,72" stroke="#E6E2D8" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="135" cy="128" rx="24" ry="14" fill="#D8D4C8"/>
+              <ellipse cx="220" cy="130" rx="26" ry="14" fill="#EAE7DD"/>
+              <polygon points="65,142 265,142 250,168 80,168" fill="#7D7A70"/>
+            `;
+            break;
+          case 'wall-stalactites':
+          case 'water-level-stalactites':
+          case 'crawling-rock':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#242422"/>
+              <path d="M0,0 H320 V82 L285,112 L255,78 L220,125 L185,84 L145,132 L110,80 L65,118 L30,76 L0,95 Z" fill="#C4C0B4"/>
+              <path d="M0,142 Q160,136 320,144 V200 H0 Z" fill="#3B3B37"/>
+            `;
+            break;
+          case 'pagoda-stalagmite':
+          case 'spire-pillar':
+          case 'touching-pillar':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#1E1E1C"/>
+              <path d="M115,200 L125,110 L142,42 L152,25 L162,45 L178,115 L188,200 Z" fill="#EAE7DD"/>
+              <circle cx="225" cy="115" r="11" fill="#B8B4A8"/>
+              <path d="M210,128 H240 L244,185 H206 Z" fill="#6E6B62"/>
+              <line x1="210" y1="135" x2="178" y2="135" stroke="#B8B4A8" stroke-width="4"/>
+            `;
+            break;
+          case 'reading-map':
+          case 'summit-pointing':
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#C4C0B4"/>
+              <circle cx="115" cy="88" r="15" fill="#2E2E2B"/>
+              <path d="M88,106 Q115,100 142,106 L152,165 H78 Z" fill="#EAE7DD"/>
+              <circle cx="205" cy="92" r="14" fill="#2E2E2B"/>
+              <path d="M180,108 Q205,102 230,108 L238,165 H172 Z" fill="#5A5852"/>
+              <polygon points="125,135 195,132 188,162 132,165" fill="#FFFDF5"/>
+            `;
+            break;
+          default: // summit-horizon, cliff-edge-trees, valley-below
+            artwork = `
+              <path d="M0,0 H320 V200 H0 Z" fill="#EAE7DD"/>
+              <path d="M0,125 Q80,95 160,115 T320,105 V200 H0 Z" fill="#5C5A54"/>
+              <path d="M35,145 L85,85 M85,85 L125,65 M85,85 L72,52 M125,65 L155,55" stroke="#242422" stroke-width="3" fill="none"/>
+              <path d="M0,155 Q160,140 320,160 V200 H0 Z" fill="#2E2E2B"/>
+            `;
+        }
+
+        return `
+          <svg viewBox="0 0 320 200" class="w-full h-auto block">
+            <defs>
+              <filter id="filmGrain">
+                <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+                <feColorMatrix type="saturate" values="0"/>
+                <feComponentTransfer><feFuncA type="linear" slope="0.14"/></feComponentTransfer>
+                <feComposite in2="SourceGraphic" operator="in"/>
+              </filter>
+            </defs>
+            ${artwork}
+            <rect width="320" height="200" fill="#ffffff" filter="url(#filmGrain)" opacity="0.45" pointer-events="none"/>
+            <text x="298" y="186" text-anchor="end" class="film-date-stamp" font-size="13">${dateStr}</text>
+          </svg>
+        `;
+      }
+
+      const galleryGrid = document.getElementById('archival-gallery-grid');
+      const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+      let currentFilteredPhotos = [...archivalPhotos];
+      let currentModalIndex = 0;
+
+      function renderGallery(category = 'all') {
+        galleryGrid.innerHTML = '';
+        currentFilteredPhotos = category === 'all'
+          ? archivalPhotos
+          : archivalPhotos.filter(p => p.category === category);
+
+        currentFilteredPhotos.forEach((photo, idx) => {
+          const card = document.createElement('article');
+          card.className = 'bg-white rounded-3xl overflow-hidden shadow-heritage border border-ancientGold/25 hover:border-ancientGold transition-all group cursor-pointer flex flex-col';
+          card.innerHTML = `
+            <div class="vintage-film-frame">
+              <div class="group-hover:scale-105 transition-transform duration-500">
+                ${createFilmSceneSVG(photo.scene, photo.date)}
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/75 text-ancientGoldLight text-xs font-heading">
+                ${photo.page}
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-heading font-bold text-base sm:text-lg text-emeraldDeep group-hover:text-seaTeal transition-colors">
+                  ${photo.title}
+                </h3>
+                <p class="text-xs sm:text-sm text-emeraldDeep/80 mt-2 leading-relaxed">
+                  ${photo.caption}
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-emeraldDeep/10 flex items-center justify-between text-xs font-heading text-seaTeal">
+                <span>คลิกเพื่อขยายภาพ</span>
+                <span>บันทึก พ.ศ. ๒๕๓๘ →</span>
+              </div>
+            </div>
+          `;
+          card.addEventListener('click', () => openPhotoModal(idx));
+          galleryGrid.appendChild(card);
+        });
+      }
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => {
+            b.classList.remove('active', 'bg-emeraldDeep', 'text-ancientGoldLight', 'font-semibold');
+            b.classList.add('bg-white', 'text-emeraldDeep', 'border', 'border-emeraldDeep/20');
+          });
+          btn.classList.add('active', 'bg-emeraldDeep', 'text-ancientGoldLight', 'font-semibold');
+          btn.classList.remove('bg-white', 'text-emeraldDeep', 'border', 'border-emeraldDeep/20');
+          renderGallery(btn.dataset.filter);
+        });
+      });
+
+      // Lightbox Modal Logic
+      const modal = document.getElementById('photo-modal');
+      const modalSvg = document.getElementById('modal-svg-container');
+      const modalBadge = document.getElementById('modal-badge');
+      const modalDate = document.getElementById('modal-date');
+      const modalTitle = document.getElementById('modal-title');
+      const modalCaption = document.getElementById('modal-caption');
+      const modalCounter = document.getElementById('modal-counter');
+
+      function updateModalContent() {
+        const photo = currentFilteredPhotos[currentModalIndex];
+        modalSvg.innerHTML = `<div class="w-full max-w-xl vintage-film-frame rounded-xl">${createFilmSceneSVG(photo.scene, photo.date)}</div>`;
+        modalBadge.textContent = photo.page;
+        modalDate.textContent = photo.date;
+        modalTitle.textContent = photo.title;
+        modalCaption.textContent = photo.caption;
+        modalCounter.textContent = `${currentModalIndex + 1} / ${currentFilteredPhotos.length}`;
+      }
+
+      function openPhotoModal(index) {
+        currentModalIndex = index;
+        updateModalContent();
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closePhotoModal() {
+        modal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      document.getElementById('modal-close').addEventListener('click', closePhotoModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closePhotoModal();
+      });
+
+      document.getElementById('modal-prev').addEventListener('click', () => {
+        currentModalIndex = (currentModalIndex - 1 + currentFilteredPhotos.length) % currentFilteredPhotos.length;
+        updateModalContent();
+      });
+
+      document.getElementById('modal-next').addEventListener('click', () => {
+        currentModalIndex = (currentModalIndex + 1) % currentFilteredPhotos.length;
+        updateModalContent();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (modal.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closePhotoModal();
+        if (e.key === 'ArrowLeft') document.getElementById('modal-prev').click();
+        if (e.key === 'ArrowRight') document.getElementById('modal-next').click();
+      });
+
+      renderGallery('all');
+
+      // -------------------------------------------------------------------
+      // 5. COMPLETE 8-CHAPTER LEGEND POETRY READER (ตำนานคำกลอน ๘ หน้า)
+      // -------------------------------------------------------------------
+      const legendChapters = [
+        {
+          chapter: 1,
+          shortTitle: 'ตอนที่ ๑: กำเนิดพญากอบ',
+          title: 'ตอนที่ ๑ (หน้า ๑) : กำเนิดพญากอบ บุตรท้าวภูชงค์นาคราช และกำเนิดนาม "ถ้ำเล"',
+          summary: 'พญากอบ บุตรท้าวภูชงค์นาคราชผู้มีเกล็ดขาวผ่องดั่งไข่มุก พบรักกับนางศรีขัน พาหนีไปเที่ยวทะเลสิเกาจนนางตั้งครรภ์ จึงเหาะพามาพบภูเขาใหญ่กลางทุ่งและตั้งชื่อว่า "ถ้ำเล"',
+          stanzas: [
+            ['กาลครั้งหนึ่ง ครั้งนั้น เมื่อนานมา', 'มีเจ้าฟ้า นาคา พญากอบ'],
+            ['มีบุญญาธิการ ชาญเชี่ยวครบ', 'นาคสยบ ทั่วทั้ง วังบาดาล'],
+            ['เกล็ดขาวผ่อง ยองใย ดั่งแสงฉาน', 'นัยน์ตาสุก ปลั่งแดง โดยประมาณ'],
+            ['กายยาว หนึ่งโยชน์ ใจลำพอง', 'เจ็ดลำตาล ตัวใหญ่ ที่องอาจ'],
+            ['เป็นลูกท่าน ท้าวภูชงค์ ถ้วนทั้งผอง', 'เป็นราชา นาคราช คึกคะนอง'],
+            ['เมื่อเติบใหญ่ เหี้ยมฮึก ท่องเที่ยวกัน', 'ได้ชักชวน เพื่อนพ้อง ดั้นด้น'],
+            ['เดินทาง ได้พันปี ได้พบรัก', 'นารี ชื่อศรีขัน พญากอบ'],
+            ['แปลงองค์ ทรงราชัน รวมรักกัน', 'แล้วพาหนี ไปสิเกา เดินทาง'],
+            ['เที่ยวท่อง ท้องทะเล รอนเร', 'ไปตลอด จนศรีขัน ตั้งครรภ์'],
+            ['อยากกินเงา ทุกยอดเขา จึงเหาะพา', 'มองเห็น เขาใหญ่ อุ้มนาง'],
+            ['องค์นาคา ภูผา เราให้ชื่อ', 'ให้เจ้าเห่ ลูกยา เจ้างาม'],
+            ['ข้ามทะเล ในธารา พลางสรวลเส', 'ว่าถ้ำเล เหมือนบาดาล']
+          ]
+        },
+        {
+          chapter: 2,
+          shortTitle: 'ตอนที่ ๒: เนรมิตคูหา',
+          title: 'ตอนที่ ๒ (หน้า ๒) : พญากอบเนรมิตถ้ำ ปูลาดพลอยเพชรเจ็ดสิบไห และวงจรชีวิตปลาตูหนา',
+          summary: 'พญากอบหุงดวงจิตเป็นไฟเจาะภูเขาเกิดเป็นถ้ำน้ำใส ปูลาดพลอยเพชร ๗๐ ไห บรรยายความอุดมสมบูรณ์ของสัตว์น้ำ ค้างคาว นกนางแอ่น และวงจรชีวิตอันน่าอัศจรรย์ของปลาตูหนา',
+          stanzas: [
+            ['พูดพลาง วางท่า เนรมิต', 'หุงดวงจิต เป็นไฟ ไหม้เผาผลาญ'],
+            ['เจาะหิน ดินแยก จนแหลกลาญ', 'โอมอ่าน เวทย์มนต์ จนพอใจ'],
+            ['เกิดเป็นถ้ำ น้ำไหล ใสสะอาด', 'ปูลาด พลอยเพชร เจ็ดสิบไห'],
+            ['แล้วพานาง ศรีขัน เข้าใน', 'อุ้มเจ้า ลงทันใด ที่ไสยา'],
+            ['งามเอย คูหา ดารดาษ', 'ธาราริน รวยราด สาดภูผา'],
+            ['ไหลเซาะไช ไล่รด ปลากดนา', 'ปลาเนื้ออ่อน เริงร่า ชลาลัย'],
+            ['ทั้งปลาช่อน ปลาดุก รุกปลาหมอ', 'ค้างคาวห้อย เอียงคอ อยู่ไหว ๆ'],
+            ['เห็นนกนางแอ่นนา พาคู่ไป', 'พวกลิงค่าง บ่างไพร โจนไปมา'],
+            ['มีสัตว์หนึ่ง น่าขัน ตัวมัน', 'แสนประหลาด ชาติตูหนา'],
+            ['ดูคล้ายคล้าย ปลาไหล ในท้องนา', 'มันเกิด ในมหาสมุทรไทย'],
+            ['ใช้ชีวิต เล่นโลด ตามโขดหิน', 'หากิน แหวกว่าย สายน้ำไหล'],
+            ['เมื่อย่างเข้า วัยหนุ่ม จับกลุ่มไป', 'ห้วง ชลาลัย ในน้ำเค็ม'],
+            ['เมื่อพานพบ สบคู่ สมสู่กัน', 'ลูกมัน ตัวยาว เท่าปลายเข็ม'],
+            ['ปฏิสนธิ ที่น้ำเค็ม', 'โตเต็ม ตัวลาย ว่ายขึ้นดอย']
+          ]
+        },
+        {
+          chapter: 3,
+          shortTitle: 'ตอนที่ ๓: สรรพสัตว์ในถ้ำ',
+          title: 'ตอนที่ ๓ (หน้า ๓) : ชมธรรมชาติและสรรพสัตว์รอบเขากอบ',
+          summary: 'พรรณนาวิถีชีวิตสัตว์นานาชนิดรอบเขากอบ ทั้งหอยกาบ หอยโข่ง ฝูงลิง ตะพาบน้ำ นกกินปลา นกหัวขวาน นกยาง ไก่ป่า และนกนางแอ่น',
+          stanzas: [
+            ['เห็นริกริก ในโคลน โน่นหอยกาบ', 'มันอ้าปาก งาบงาบ ด้วยกาบหอย'],
+            ['ฝูงลิงมา นั่งท่า ตั้งตาคอย', 'จะจับหอย กาบกิน ด้วยลิ้นลิง'],
+            ['พอมองไป ทางโน้น โนนหอยโข่ง', 'ตัวมันโป่ง ละม้าย คล้ายหัวสิงห์'],
+            ['พวกกระรอก กะแตไต่ บันไดลิง', 'ตะพาบน้ำ นอนนิ่ง อิงหาดทราย'],
+            ['เห็นนกกินปลาร้อง ก้องกิ๊กกิ๊ก', 'จิกหัวปัก ปลาดิ้น กลิ่นปลาหงาย'],
+            ['กลับเจาะท้าย ขลุกขลัก ไม่ยักตาย', 'กินนก ออกทวาร'],
+            ['เสียงนก หัวขวานเคาะ เจาะต้นไม้', 'เจาะข้างซ้าย ข้างขวา ให้สงสาร'],
+            ['เจ้านกเอี้ยง มีกรรม ทำมานาน', 'มันเอาหัว เป็นขวาน รำคาญใจ'],
+            ['นกยางเดิน เคียงคู่ หาปูหอย', 'มันเกร็งคอ รอคอย หอยตัวไหน'],
+            ['หอยกระดิก นกขยับ จับทันใด', 'จับได้ ตัวสวย ๆ ด้วยชำนาญ'],
+            ['ที่ตรงข้าม กอไผ่ มีไก่ป่า', 'กุ๊กกุ๊ก ชวนมา หาอาหาร'],
+            ['พอได้ยิน เสียงคน หนีลนลาน', 'โผบินผ่าน ยอดไผ่ ไปในนา'],
+            ['ดูโน่นนก นางแอ่น ชูแพนหาง', 'ปีกกาง เล่นลม ชมเวหา'],
+            ['คนเขาว่า รังเจ้า นั้นเข้ายา', 'จัดเป็นอาหารเสริม เพิ่มพลัง']
+          ]
+        },
+        {
+          chapter: 4,
+          shortTitle: 'ตอนที่ ๔: คำอธิษฐานรัก',
+          title: 'ตอนที่ ๔ (หน้า ๔) : ชมหินงอกหินย้อย คำอธิษฐานรักนิรันดร์ และเพลงกล่อมศรีขัน',
+          summary: 'พญากอบชี้ชวนนางศรีขันชมความวิจิตรของหินงอกหินย้อย บัลลังก์มรกต กราบสิ่งศักดิ์สิทธิ์ขอให้ความรักถาวรทุกชาติภพ และกล่อมนางศรีขันหลับใหล',
+          stanzas: [
+            ['น้องเอ๋ย ตรงนี้ มีหินงอก', 'ตรงโน้น เหมือนจอก มีน้ำขัง'],
+            ['ตรงนั้น เหมือนของขลัง ห้อยรุงรัง', 'ตรงนี้ หินย้อย ย้อยลงมา'],
+            ['ตรงนั้น แขวนสร้อย เกล็ดหิมะ', 'มองเหมือนเพชร เป็นระย้า ผ้าบุปผา'],
+            ['นั่นบัลลังก์ มรกต หยดน้ำตา', 'อินทรา สง่างาม'],
+            ['ขอกราบท้าวเทวา ผู้อารักษ์', 'ผู้ปกปัก คุ้มครอง ของโลกสาม'],
+            ['ขอกราบสิ่ง ศักดิ์สิทธิ์ สถิตย์คาม', 'ขอให้ความ รักข้า จงถาวร'],
+            ['ชาติหน้าถ้า เจ้าเกิด เป็นถ้ำใหญ่', 'ขอพี่เป็น ธารน้ำไหล ในสิงขร'],
+            ['ที่จะโอบ อุ้มเจ้า เคล้าบังอร', 'ที่จะต้อน น้องเจ้า เข้าถ้ำเล'],
+            ['พี่จะเป็น เรือ สำเภาใหญ่', 'ถ้าเจ้าเกิด เสาใบ ไม่ห่างเห'],
+            ['ถ้าเจ้าบังเกิดมา เป็นสายเปล', 'พี่จะนั่ง คอยเห่ ให้เจ้านอน'],
+            ['ขอติดตาม เจ้าไป ในทุกชาติ', 'ที่จะยอม เป็นทาส สายสมร'],
+            ['แม้เจ้าอยู่ ในวารี สีทันดร', 'ยอมม้วยมรณ์ ขอว่ายน้ำ ตามเจ้าไป'],
+            ['จงหลับเถิด คนดี พี่จะกล่อม', 'ภายในอ้อม กอดพี่ยา อย่าสงสัย'],
+            ['เจ้าจงหลับ ให้สบาย เถิดสายใจ', 'เทพอวยชัย ให้ศรีขัน จงฝันดี']
+          ]
+        },
+        {
+          chapter: 5,
+          shortTitle: 'ตอนที่ ๕: ผานางคอย',
+          title: 'ตอนที่ ๕ (หน้า ๕) : กำเนิดนาคแฝดแปดหมื่นองค์ ศึกยักษ์หูแกง และกำเนิด "ผานางคอย"',
+          summary: 'นางศรีขันประสูติโอรสนาคแฝดแปดหมื่นองค์ ฝ่ายยักษ์หูแกงแห่งเขาลายร่วมกับนายพันตามหานาน ๕ ปีจนพบ จึงแผลงศรอัคคีปาดภูเขา นางศรีขันวิ่งหนีไปคอยสามีเกิดเป็น "ผานางคอย"',
+          stanzas: [
+            ['ขอให้ลูก น้อย ๆ ในครรภา', 'จงรับพร เทวา ทุกราศี'],
+            ['เมื่อเติบใหญ่ ให้ได้ ครองบุรี', 'เป็นราชา นาคี และนาคา'],
+            ['จนถ้วน กำหนด ทศมาส', 'ลูกภุชงค์ นาคราช แสนสุขา'],
+            ['คลอดเป็นแฝด แปดหมื่น องค์นาคา', 'พระบิดา พญากอบ แสนชอบใจ'],
+            ['กล่าวถึงยักษ์ หูแกง ผู้แรงฤทธิ์', 'สิงสถิตย์ เขาลาย หลายสมัย'],
+            ['ออกตามหา ศรีขัน ยอดยาใจ', 'ลูกเอย เจ้าไป ถึงไหนกัน'],
+            ['ตามวน เวียนหา ถึงห้าปี', 'ยังไม่พบ นารี เจ้าศรีขัน'],
+            ['ยกทัพ กลับมา หานายพัน', 'จึงช่วยกัน ตามหา จนมาเจอ'],
+            ['มาเห็น พญากอบ กับศรีขัน', 'หยอกกัน คลอเคลีย กำลังเผลอ'],
+            ['หูแกง ยืนชะเง้อ ส่องเพื่อนเกลอ', 'จนพอได้ จังหวะ ที่กลางลาน'],
+            ['ยักษ์แผลงศร อัคคี กะพอดี', 'กับนายพัน เหลือบเห็น ไม่เป็นการ'],
+            ['คอยที คาถา ของนาคี', 'พญากอบ จึงโอมอ่าน'],
+            ['ศรอัคคี พุ่งพลาด ปาดภูเขา', 'องค์นางเจ้า ศรีขัน พลันวิ่งหนี'],
+            ['วิ่งหนี นางคอยใน คูหานี้', 'ผานางคอย รอสามี จึงมีมา']
+          ]
+        },
+        {
+          chapter: 6,
+          shortTitle: 'ตอนที่ ๖: เขาหัวแตก-เลสองห้อง',
+          title: 'ตอนที่ ๖ (หน้า ๖) : ยอดเขากระเด็นเป็น "เขาหัวแตก" และปลักนาคกลายเป็น "เลสองห้อง"',
+          summary: 'ยอดเขากอบที่ถูกศรอัคคีปาดกระเด็นตกกลางนากลายเป็น "เขาหัวแตก" พญากอบหลบเลี่ยงยักษ์หูแกงนาน ๗ ปีจนปลักนาคกลายเป็น "เลสองห้อง" แล้วมุดดินซ่อนตัวเพื่อขุดรูกลับมาหาเมีย',
+          stanzas: [
+            ['ยอดภูเขา ถูกปาด ขาดกระเด็น', 'หัวแตก กลายเป็น ชื่อภูผา'],
+            ['กระแทกลง กับพื้น ที่กลางนา', 'มีฝูง มัจฉา มาคลอเคลีย'],
+            ['พญากอบ ไปหา นายหน้าแดง', 'ยักษ์หูแกง ตามมา จะฆ่าเสีย'],
+            ['พญากอบ ไม่สู้ เพราะห่วงเมีย', 'หลบเลี่ย พัลวัน กันเจ็ดปี'],
+            ['หูแกง ไล่ล่า พญากอบ', 'นาคคอยหลบ วนเวียน เปลี่ยนทางหนี'],
+            ['ปลักนาค กลายเป็น ห้วงนที', 'สองห้อง ชื่อนี้ มีน้ำวน'],
+            ['พญากอบ มุดดิน หลบซ่อนกลับถ้ำ', 'หูแกง นอนในน้ำ คิดสับสน'],
+            ['แล้วสั่งใช้ โอวาท ไพร่พล', 'นอนหมอบ ขอบสายชล วนเวียนดู'],
+            ['เฝ้าถ้ำ ศรีขัน กัลยา', 'คอยท่า หน้าอดสู'],
+            ['วันวัน เฝ้าแต่ คอยแลดู', 'ลูกงู แปดหมื่น ค่อยชื่นใจ'],
+            ['ชาตินี้ จะมีสิทธิ ได้ใกล้ชิดตัว', 'หรือต้องอยู่ แต่ตัว ยังสงสัย'],
+            ['พญากอบ ขุดรู เสร็จเมื่อใด', 'หลอกหูแกง ให้ผัวเมีย คงพบกัน'],
+            ['ตำนาน เรื่องดัง ยังไม่จบ', 'วันมาพบ แปดหมื่น นะศรีขัน'],
+            ['พ่อเรียกหา มานาน ก็เช่นกัน', 'ขอลูก รอ...']
+          ]
+        },
+        {
+          chapter: 7,
+          shortTitle: 'ตอนที่ ๗: ลูกงูเผือกเฝ้าถ้ำ',
+          title: 'ตอนที่ ๗ (หน้า ๗) : คำเตือนใจเมื่อพบงูเผือกในถ้ำ และเสียงขุดดินของพญากอบ',
+          summary: 'เตือนนักท่องเที่ยวว่าหากพบงูเผือกในถ้ำอย่าทำร้าย เพราะคือลูกหลานพญากอบที่คอยเฝ้าทรัพย์สินและรอกลับมาพบหน้าบิดาที่กำลังขุดแผ่นดินอยู่แถวบางดี',
+          stanzas: [
+            ['เมื่อท่านพาน พบงู จงรู้ไว้', 'เขาไม่ใช่ ศัตรู ผู้จองผลาญ'],
+            ['เขาเป็นลูก พญากอบ ตามตำนาน', 'เป็นหลาน ท้าวภูชงค์ องค์นาคา'],
+            ['เมื่อท่านเจอ นาคา อย่าทำร้าย', 'เขาคอยเฝ้า ทรัพย์สิน ของนาคา'],
+            ['เฝ้ามา ทุกคืน เป็นหมื่นปี', 'ศรีขันก็ เป็นหม้าย อย่าอิจฉา'],
+            ['ถ้ำทอง บัดนี้ สีสกปรก', 'แสนรก ชะมัด น่าบัดสี'],
+            ['เพราะศรีขัน มีทุกข์หนัก สักหมื่นปี', 'นางเฝ้าแต่ โศกี ทุกวี่วัน'],
+            ['ลูกน้อย ก็คอย แต่ซุกซน', 'ชอบนอนขวาง ทางคน จนเสียขวัญ'],
+            ['พ่อของเขา ไม่อยู่ ช่วยดูกัน', 'ส่งเสียง ดังลั่น อยู่บางดี'],
+            ['พญากอบ ขุดรู ทุกวันคืน', 'กว่าจะขุด ถึงถ้ำนี้ ก็สุดฝืน'],
+            ['ถ้าหูท่าน ได้ยิน หินครืนครืน', 'พญากอบ แทรกพื้น ปฐพี'],
+            ['พญากอบ นาคา มาวันใด', 'หินในถ้ำ ทั้งหลาย จะผุดสี'],
+            ['หินเพชรพลอย เพทาย กลายเป็นดี', 'ถ้ำทะเล จะมี สีแวววาว'],
+            ['มาเถิดมา พวกเรา เอาใจช่วย', 'ถ้ำทะเล จะสวย ด้วยสีขาว'],
+            ['รอวัน พญากอบ มาพบเรา', 'ลูกงูขาว ได้พบพ่อ ขอเมตตา']
+          ]
+        },
+        {
+          chapter: 8,
+          shortTitle: 'ตอนที่ ๘: คำทำนายรุ่งเรือง',
+          title: 'ตอนที่ ๘ (หน้า ๘) : คำทำนายแห่งความรุ่งเรืองและสันติสุขนิรันดรของชาวเขากอบ',
+          summary: 'เมื่อพญากอบกลับคืนสู่ถ้ำทะเลเขากอบ คูหาจะส่องประกายสดใส เมืองบาดาลฟื้นชีวี และชาวเขากอบจะมั่งมีสุขสันติ์นิรันดร',
+          stanzas: [
+            ['ถึงวันนั้น เขากอบ จะเฟื่องฟู', 'พญานาค คืนสู่ ในคูหา'],
+            ['ถ้ำทะเล จะสดใส ในทันตา', 'คนเมืองบาดาลตื่น ฟื้นชีวี'],
+            ['เหล่าสมุน บริวาร จะบานชื่น', 'เหมือนตื่น จากฝัน พลันสุขี'],
+            ['หมู่พวกเรา เขากอบ จะมั่งมี', 'จะสดศรี สุขสันติ์ นิรันดร']
+          ]
+        }
+      ];
+
+      const chapterTabsContainer = document.getElementById('chapter-tabs');
+      const poemContainer = document.getElementById('poem-container');
+      const showAllBtn = document.getElementById('btn-show-all-chapters');
+      let activeChapterMode = 'all'; // 'all' or chapter number 1-8
+      let poemFontSize = 18; // px
+
+      function renderChapterTabs() {
+        chapterTabsContainer.innerHTML = '';
+        legendChapters.forEach(ch => {
+          const btn = document.createElement('button');
+          const isSelected = activeChapterMode === ch.chapter;
+          btn.className = `px-2.5 py-2 rounded-xl border text-center transition ${isSelected ? 'bg-ancientGold text-emeraldDeep border-ancientGold font-bold' : 'bg-emeraldMid/80 text-limestone border-ancientGold/30 hover:border-ancientGold'}`;
+          btn.textContent = `ตอนที่ ${ch.chapter}`;
+          btn.title = ch.shortTitle;
+          btn.addEventListener('click', () => {
+            activeChapterMode = ch.chapter;
+            renderChapterTabs();
+            renderPoemChapters();
+          });
+          chapterTabsContainer.appendChild(btn);
+        });
+
+        showAllBtn.classList.toggle('ring-2', activeChapterMode === 'all');
+        showAllBtn.classList.toggle('ring-white', activeChapterMode === 'all');
+      }
+
+      function renderPoemChapters() {
+        poemContainer.innerHTML = '';
+        const list = activeChapterMode === 'all'
+          ? legendChapters
+          : legendChapters.filter(c => c.chapter === activeChapterMode);
+
+        list.forEach(ch => {
+          const card = document.createElement('article');
+          card.className = 'bg-emeraldDeep/85 backdrop-blur-md rounded-3xl p-6 sm:p-10 border border-ancientGold/40 shadow-2xl';
+          
+          const stanzasHTML = ch.stanzas.map(pair => `
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-8 py-1.5 border-b border-limestone/10 last:border-b-0">
+              <div class="text-limestone">${pair[0]}</div>
+              <div class="text-ancientGoldLight/95 sm:pl-2">${pair[1]}</div>
+            </div>
+          `).join('');
+
+          card.innerHTML = `
+            <div class="border-b border-ancientGold/30 pb-4 mb-6">
+              <span class="inline-block px-3 py-1 rounded-full bg-ancientGold/20 text-ancientGoldLight text-xs font-heading mb-2">
+                ต้นฉบับหน้า ${ch.chapter} / ๘
+              </span>
+              <h3 class="font-heading font-bold text-xl sm:text-2xl text-white">
+                ${ch.title}
+              </h3>
+              <p class="text-xs sm:text-sm text-teal-200 mt-2 leading-relaxed">
+                <strong>เนื้อเรื่องย่อ:</strong> ${ch.summary}
+              </p>
+            </div>
+            <div class="poem-verses space-y-1 leading-relaxed" style="font-size: ${poemFontSize}px;">
+              ${stanzasHTML}
+            </div>
+          `;
+          poemContainer.appendChild(card);
+        });
+      }
+
+      showAllBtn.addEventListener('click', () => {
+        activeChapterMode = 'all';
+        renderChapterTabs();
+        renderPoemChapters();
+      });
+
+      document.getElementById('font-inc').addEventListener('click', () => {
+        if (poemFontSize < 24) {
+          poemFontSize += 2;
+          document.querySelectorAll('.poem-verses').forEach(el => el.style.fontSize = `${poemFontSize}px`);
+        }
+      });
+
+      document.getElementById('font-dec').addEventListener('click', () => {
+        if (poemFontSize > 14) {
+          poemFontSize -= 2;
+          document.querySelectorAll('.poem-verses').forEach(el => el.style.fontSize = `${poemFontSize}px`);
+        }
+      });
+
+      renderChapterTabs();
+      renderPoemChapters();
+    });
+  </script>
+</body>
+</html>
